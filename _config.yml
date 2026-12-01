@@ -1,0 +1,7 @@
+title: EAST — legal
+description: Privacy policy, terms of use and account deletion for the EAST app (Barracud'Apps SRL)
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
