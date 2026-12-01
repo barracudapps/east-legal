@@ -31,11 +31,11 @@ Esfinge**, que es responsable de su contenido y de su premio.
 
 ## 3. Cuentas y requisitos
 
-3.1. Para utilizar EAST debe tener **al menos 13 años**. Si tiene menos de la
-edad de consentimiento digital de su país (entre 13 y 16 años según el país),
-necesita la autorización de su madre, padre o tutor legal, que acepta estas
-condiciones en su nombre y es responsable del uso que usted haga de EAST,
-incluidas las compras.
+3.1. EAST está reservado a adultos. Para utilizar EAST, tanto si crea una
+cuenta como si juega como invitado, debe **haber alcanzado la mayoría de edad
+en su país de residencia y tener al menos 18 años**. La aplicación lo
+comprueba al iniciarse por primera vez pidiéndole su fecha de nacimiento; si
+no alcanza esa edad, su cuenta se elimina.
 
 3.2. Para convertirse en **Esfinge**, debe ser mayor de edad según la ley de su
 país y superar nuestra verificación de identidad: usted envía fotos de un
@@ -62,13 +62,13 @@ respuestas de la aplicación o de nuestros servidores, o confabularse con la
 Esfinge de un enigma en el que participe. No está permitido publicar las
 respuestas ni la ubicación de un objetivo mientras un enigma esté en curso.
 
-4.2. **Juegue con seguridad y respete la ley.** Los enigmas sobre el terreno se
-desarrollan en espacios públicos. Usted sigue siendo responsable de su propia
-seguridad y de la de las personas a su cargo (los menores deben ir
-acompañados cuando proceda). Respete las normas de tráfico, la propiedad
-privada, la naturaleza y a las personas de su entorno. No entre nunca en un
-lugar privado sin permiso, no corra riesgos para alcanzar un objetivo y deje de
-jugar si un lugar le parece peligroso; después, denúncielo en la aplicación.
+4.2. **Juegue con seguridad y respete la ley.** Los enigmas sobre el terreno
+se desarrollan en espacios públicos. Usted sigue siendo responsable de su
+propia seguridad y de la de las personas a su cargo. Respete las normas de
+tráfico, la propiedad privada, la naturaleza y a las personas de su entorno.
+No entre nunca en un lugar privado sin permiso, no corra riesgos para alcanzar
+un objetivo y deje de jugar si un lugar le parece peligroso; después,
+denúncielo en la aplicación.
 
 4.3. **Ubicación.** Las etapas sobre el terreno se validan mediante la posición
 de su dispositivo, solo mientras juega (véase la Política de privacidad). El
@@ -125,15 +125,15 @@ enviarlo sin coste adicional.
   enigma indiquen otra cosa;
 * ofrecer solo premios lícitos: **ni dinero en efectivo, ni criptoactivos, ni
   tarjetas regalo canjeables por dinero**, ni armas, alcohol, tabaco, drogas,
-  medicamentos, artículos peligrosos, falsificados o para adultos, ni animales,
-  ni nada cuya venta esté restringida por edad si pueden jugar menores;
+  medicamentos, artículos peligrosos, falsificados o para adultos, ni
+  animales, ni nada cuya venta esté restringida por edad;
 * conservar la prueba de entrega y facilitarla cuando se le solicite.
 
-6.3. **Contenido.** Sus enigmas, textos e imágenes deben ser suyos o utilizarse
-con permiso; no deben ser ilícitos, de odio, discriminatorios, violentos,
-sexuales, difamatorios, engañosos ni contrarios al orden público; no deben
-señalar ni nombrar a particulares, y deben ser aptos para jugadores a partir
-de 13 años.
+6.3. **Contenido.** Sus enigmas, textos e imágenes deben ser suyos o
+utilizarse con permiso; no deben ser ilícitos, de odio, discriminatorios,
+violentos, sexuales, difamatorios, engañosos ni contrarios al orden público;
+no deben señalar ni nombrar a particulares, y deben seguir siendo aptos para
+un público adulto general (sin contenido explícito, de odio o ilícito).
 
 6.4. **Lugares.** Para las etapas sobre el terreno, debe elegir **lugares
 seguros y lícitos**:
@@ -223,10 +223,9 @@ azar.
 8.3. **Ganador.** El ganador es la primera cuenta cuya validación de la última
 etapa queda registrada en nuestros servidores (hora del servidor). Un solo
 premio por enigma, salvo que las bases indiquen otra cosa. Al ganador se le
-puede pedir que confirme su identidad y, si tiene menos de la edad de
-consentimiento digital, la conformidad de su madre, padre o tutor. Las cuentas
-que hayan incumplido estas condiciones quedan descalificadas y puede
-declararse ganador al siguiente Aventurero que reúna los requisitos.
+puede pedir que confirme su identidad y su edad. Las cuentas que hayan
+incumplido estas condiciones quedan descalificadas y puede declararse ganador
+al siguiente Aventurero que reúna los requisitos.
 
 8.4. **Entrega.** La Esfinge entrega el premio. Facilitamos el contacto, pero
 no garantizamos el premio. Si una Esfinge no lo entrega, denúncielo: podemos

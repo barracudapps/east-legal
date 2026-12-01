@@ -28,8 +28,8 @@ solicitudes.
 
 | Categoría | Datos | Origen | Afectados |
 |---|---|---|---|
-| Cuenta | Dirección de correo electrónico, contraseña (almacenada únicamente como hash por Firebase Authentication), identificador técnico, nombre visible, avatar opcional, idioma, país, confirmación de edad (y, por debajo de la edad de consentimiento digital, confirmación del consentimiento parental) | Usted | Todos |
-| Cuenta de invitado | Solo un identificador técnico, si juega sin crear una cuenta | Generado | Invitados |
+| Cuenta | Dirección de correo electrónico, contraseña (almacenada únicamente como hash por Firebase Authentication), identificador técnico, nombre visible, avatar opcional, idioma, país, confirmación de que es mayor de edad (su fecha de nacimiento no se conserva) | Usted | Todos |
+| Cuenta de invitado | Un identificador técnico, la confirmación de que es mayor de edad y su país (su fecha de nacimiento no se conserva), si juega sin crear una cuenta | Generado | Invitados |
 | Juego | Enigmas iniciados y resueltos, etapa actual, número y hora de los intentos, pistas desbloqueadas, forma de acceso (gratuito, anuncio, pase, compra), victorias, enigmas favoritos, valoraciones que da, su código de invitación y los amigos que se registraron con él | Generados por su uso | Aventureros |
 | Respuestas | Las respuestas de texto y los códigos que envía. La aplicación solo envía una huella (hash) de cada respuesta, que nuestra base de datos compara con las huellas almacenadas de las respuestas esperadas; la respuesta que usted escribió no se conserva | Usted | Aventureros |
 | **Ubicación precisa** | La posición GPS de su dispositivo, **solo mientras juega una etapa geolocalizada**, para comprobar si ha llegado a la zona objetivo | Su dispositivo, con su permiso | Aventureros que juegan enigmas sobre el terreno |
@@ -137,9 +137,6 @@ AdMob (solo en Android e iOS; no hay anuncios en escritorio).
   local para limitar la frecuencia y prevenir el fraude, según describe Google.
 * En iOS, EAST no solicita el permiso de App Tracking Transparency salvo que sea
   necesario; sin él, no se comparte el identificador publicitario.
-* Los usuarios que hayan declarado tener menos de la edad de consentimiento
-  digital de su país solo reciben anuncios no personalizados, y sus solicitudes
-  de anuncios se marcan en consecuencia.
 
 Uso de los datos por Google: [Cómo utiliza Google la información de sitios web o
 aplicaciones que utilizan sus servicios](https://policies.google.com/technologies/partner-sites).
@@ -238,19 +235,17 @@ antes la oportunidad de atender su inquietud.
 
 ## 8. Menores
 
-* Los Aventureros deben tener **al menos 13 años**.
-* Si tiene menos de la edad de consentimiento digital de su país, necesita el
-  consentimiento de su madre, padre o tutor legal para crear una cuenta. Esta
-  edad es, por ejemplo, de 13 años en Bélgica y Portugal, 14 en Italia y
-  España, 15 en Francia y 16 en Alemania, los Países Bajos, Luxemburgo e
-  Irlanda. La aplicación le pregunta su edad al registrarse y, cuando es
-  necesario, la confirmación del consentimiento parental.
-* Los usuarios por debajo de esa edad solo reciben anuncios no personalizados.
-* **Las Esfinges deben ser mayores de edad** según la ley de su país
-  (comprobado por nuestro equipo a partir de un documento de identidad). Los
-  menores nunca pueden publicar enigmas ni recibir pagos.
-* Si cree que un menor de 13 años nos ha facilitado datos personales,
-  contáctenos y los eliminaremos.
+* EAST está reservado a **adultos**: para usarlo, con una cuenta o como
+  invitado, debe haber alcanzado la mayoría de edad en su país y tener **al
+  menos 18 años**.
+* La aplicación le pide su fecha de nacimiento una sola vez, al iniciarla por
+  primera vez. No la conservamos: solo guardamos que es mayor de edad y su
+  país.
+* Si no alcanza esa edad, su cuenta se **elimina inmediatamente**.
+* **Las Esfinges son adultos** cuya identidad comprueba nuestro equipo a
+  partir de un documento de identidad.
+* Si cree que un menor nos ha facilitado datos personales, contáctenos en
+  privacy@barracudapps.com y los eliminaremos.
 
 ## 9. Seguridad
 

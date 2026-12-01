@@ -29,11 +29,11 @@ Sphinx**, who is responsible for its content and its reward.
 
 ## 3. Accounts and eligibility
 
-3.1. You must be **at least 13 years old** to use EAST. If you are below the
-age of digital consent in your country (between 13 and 16 depending on the
-country), you need the permission of a parent or legal guardian, who accepts
-these terms on your behalf and is responsible for your use of EAST,
-including purchases.
+3.1. EAST is reserved to adults. You must have **reached the age of majority
+in your country of residence, and be at least 18**, to use EAST, whether you
+create an account or play as a guest. The app checks this at first launch by
+asking for your date of birth; if you are under that age, your account is
+deleted.
 
 3.2. To become a **Sphinx**, you must be an adult under the law of your
 country and pass our identity verification: you send photos of an identity
@@ -61,10 +61,10 @@ not allowed.
 
 4.2. **Stay safe and respect the law.** Physical enigmas take place in public
 spaces. You remain responsible for your own safety and that of those you are
-responsible for (minors must be accompanied where appropriate). Respect the
-highway code, private property, nature and the people around you. Never enter
-a private place without permission, never take risks to reach a target, and
-stop playing if a location seems dangerous — then report it in the app.
+responsible for. Respect the highway code, private property, nature and the
+people around you. Never enter a private place without permission, never take
+risks to reach a target, and stop playing if a location seems dangerous — then
+report it in the app.
 
 4.3. **Location.** Physical steps are validated using your device's position,
 only while you play (see the Privacy Policy). Inaccuracies of GPS are possible;
@@ -119,14 +119,14 @@ publication, you can correct it and resubmit it at no extra cost.
 * offer only legal rewards: **no cash, no cryptoassets, no gift cards
   convertible to cash**, no weapons, alcohol, tobacco, drugs, medicines,
   dangerous, counterfeit or adult items, no animals, nothing whose sale is
-  restricted by age if minors can play;
+  restricted by age;
 * keep proof of delivery and provide it on request.
 
 6.3. **Content.** Your enigmas, texts and images must be your own or used with
-permission, and must not be illegal, hateful, discriminatory, violent,
-sexual, defamatory, misleading or contrary to public order, must not target
-or name private individuals, and must be suitable for players aged 13 and
-over.
+permission, and must not be illegal, hateful, discriminatory, violent, sexual,
+defamatory, misleading or contrary to public order, must not target or name
+private individuals, and must remain suitable for a general adult audience (no
+explicit, hateful or illegal content).
 
 6.4. **Locations.** For physical steps, you must choose **safe and lawful
 places**:
@@ -211,9 +211,8 @@ riddles, reasoning, finding places), not on chance.
 8.3. **Winner.** The winner is the first account whose validation of the last
 step is recorded by our servers (server time). Only one reward per enigma
 unless the rules say otherwise. The winner may be asked to confirm their
-identity and, if under the age of digital consent, the agreement of a parent.
-Accounts that broke these terms are disqualified and the next eligible
-Adventurer may be declared winner.
+identity and age. Accounts that broke these terms are disqualified and the
+next eligible Adventurer may be declared winner.
 
 8.4. **Delivery.** The Sphinx delivers the reward. We facilitate contact but do
 not guarantee the reward. If a Sphinx does not deliver, report it: we may

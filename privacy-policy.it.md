@@ -27,8 +27,8 @@ gestisce tutte le richieste.
 
 | Categoria | Dati | Fonte | Interessati |
 |---|---|---|---|
-| Account | Indirizzo email, password (conservata solo sotto forma di hash da Firebase Authentication), identificativo tecnico, nome visualizzato, avatar facoltativo, lingua, paese, conferma dell'età (e, al di sotto dell'età del consenso digitale, conferma del consenso dei genitori) | Tu | Tutti |
-| Account ospite | Solo un identificativo tecnico, se giochi senza creare un account | Generato | Ospiti |
+| Account | Indirizzo email, password (conservata solo sotto forma di hash da Firebase Authentication), identificativo tecnico, nome visualizzato, avatar facoltativo, lingua, paese, conferma che sei maggiorenne (la tua data di nascita non viene conservata) | Tu | Tutti |
+| Account ospite | Un identificativo tecnico, la conferma che sei maggiorenne e il tuo paese (la tua data di nascita non viene conservata), se giochi senza creare un account | Generato | Ospiti |
 | Gioco | Enigmi iniziati e risolti, tappa in corso, numero e orario dei tentativi, indizi sbloccati, modalità di accesso (gratuito, pubblicità, pass, acquisto), vittorie, enigmi preferiti, valutazioni che dai, il tuo codice invito e gli amici iscritti con esso | Generati dal tuo utilizzo | Avventurieri |
 | Risposte | Le risposte testuali e i codici che invii. L'app invia solo un'impronta (hash) di ciascuna risposta, che il nostro database confronta con le impronte memorizzate delle risposte attese; la risposta che hai digitato non viene conservata | Tu | Avventurieri |
 | **Posizione precisa** | La posizione GPS del tuo dispositivo, **solo mentre giochi una tappa geolocalizzata**, per verificare se hai raggiunto la zona obiettivo | Il tuo dispositivo, con il tuo permesso | Avventurieri che giocano enigmi sul territorio |
@@ -140,9 +140,6 @@ Google AdMob (solo su Android e iOS; nessuna pubblicità su desktop).
   locale per limitare la frequenza e prevenire le frodi, come descritto da Google.
 * Su iOS, EAST non chiede il permesso App Tracking Transparency se non quando è
   necessario; senza di esso, l'identificativo pubblicitario non viene condiviso.
-* Gli utenti che hanno dichiarato di avere meno dell'età del consenso digitale
-  nel proprio paese ricevono solo annunci non personalizzati e le loro richieste
-  di annunci vengono contrassegnate di conseguenza.
 
 Uso dei dati da parte di Google: [Come Google utilizza le informazioni dei siti
 o delle app che utilizzano i suoi servizi](https://policies.google.com/technologies/partner-sites).
@@ -240,20 +237,17 @@ prima la possibilità di rispondere alle tue preoccupazioni.
 
 ## 8. Minori
 
-* Gli Avventurieri devono avere **almeno 13 anni**.
-* Se hai meno dell'età del consenso digitale nel tuo paese, per creare un
-  account ti serve il consenso di un genitore o di chi esercita la
-  responsabilità genitoriale. Tale età è ad esempio di 13 anni in Belgio e
-  Portogallo, 14 in Italia e Spagna, 15 in Francia e 16 in Germania, Paesi
-  Bassi, Lussemburgo e Irlanda. L'app ti chiede l'età al momento
-  dell'iscrizione e, se necessario, la conferma del consenso dei genitori.
-* Gli utenti al di sotto di tale età ricevono solo annunci non personalizzati.
-* **Le Sfingi devono essere maggiorenni** secondo la legge del proprio paese
-  (verifica effettuata dal nostro team sulla base di un documento d'identità).
-  I minori non possono mai pubblicare
-  enigmi né ricevere pagamenti.
-* Se ritieni che un minore di 13 anni ci abbia fornito dati personali,
-  contattaci e li cancelleremo.
+* EAST è riservato agli **adulti**: per usarlo, con un account o come ospite,
+  devi aver raggiunto la maggiore età nel tuo paese e avere **almeno 18
+  anni**.
+* L'app ti chiede la data di nascita una sola volta, al primo avvio. Non la
+  conserviamo: teniamo solo il fatto che sei maggiorenne e il tuo paese.
+* Se non hai raggiunto tale età, il tuo account viene **cancellato
+  immediatamente**.
+* **Le Sfingi sono adulti** la cui identità è verificata dal nostro team sulla
+  base di un documento d'identità.
+* Se ritieni che un minore ci abbia fornito dati personali, contattaci
+  all'indirizzo privacy@barracudapps.com e li cancelleremo.
 
 ## 9. Sicurezza
 

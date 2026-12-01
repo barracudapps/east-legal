@@ -28,8 +28,8 @@ Anfragen.
 
 | Kategorie | Daten | Quelle | Betroffene |
 |---|---|---|---|
-| Konto | E-Mail-Adresse, Passwort (von Firebase Authentication nur als Hash gespeichert), technische Nutzer-ID, Anzeigename, optionaler Avatar, Sprache, Land, Altersbestätigung (und, unterhalb des Alters der digitalen Einwilligung, Bestätigung der elterlichen Einwilligung) | Sie | Alle |
-| Gastkonto | Nur eine technische Nutzer-ID, wenn Sie ohne Konto spielen | Erzeugt | Gäste |
+| Konto | E-Mail-Adresse, Passwort (von Firebase Authentication nur als Hash gespeichert), technische Nutzer-ID, Anzeigename, optionaler Avatar, Sprache, Land, Bestätigung, dass Sie volljährig sind (Ihr Geburtsdatum wird nicht gespeichert) | Sie | Alle |
+| Gastkonto | Eine technische Nutzer-ID, die Bestätigung, dass Sie volljährig sind, und Ihr Land (Ihr Geburtsdatum wird nicht gespeichert), wenn Sie ohne Konto spielen | Erzeugt | Gäste |
 | Spielverlauf | Begonnene und gelöste Enigmas, aktueller Schritt, Anzahl und Zeitpunkt der Versuche, freigeschaltete Hinweise, Art des Zugangs (kostenlos, Werbung, Pass, Kauf), Siege, Lieblings-Enigmas, Ihre Bewertungen, Ihr Einladungscode und die damit angemeldeten Freunde | Durch Ihre Nutzung erzeugt | Abenteurer |
 | Antworten | Die von Ihnen eingereichten Textantworten und Codes. Die App sendet nur einen Fingerabdruck (Hash) jeder Antwort, den unsere Datenbank mit den gespeicherten Fingerabdrücken der erwarteten Antworten vergleicht; die von Ihnen eingegebene Antwort wird nicht gespeichert | Sie | Abenteurer |
 | **Genauer Standort** | Die GPS-Position Ihres Geräts, **nur während Sie einen ortsgebundenen Schritt spielen**, um zu prüfen, ob Sie den Zielbereich erreicht haben | Ihr Gerät, mit Ihrer Erlaubnis | Abenteurer, die physische Enigmas spielen |
@@ -146,10 +146,6 @@ Desktop gibt es keine Werbung).
 * Unter iOS fragt EAST keine Berechtigung über App Tracking Transparency an,
   sofern dies nicht erforderlich ist; ohne diese Berechtigung wird die
   Werbe-ID nicht weitergegeben.
-* Nutzerinnen und Nutzer, die angegeben haben, jünger als das Alter der
-  digitalen Einwilligung in ihrem Land zu sein, erhalten nur nicht
-  personalisierte Werbung, und ihre Anzeigenanfragen werden entsprechend
-  gekennzeichnet.
 
 Datennutzung durch Google: [Wie Google Daten von Websites oder Apps verwendet,
 die Google-Dienste nutzen](https://policies.google.com/technologies/partner-sites).
@@ -250,20 +246,18 @@ Anliegen zu klären.
 
 ## 8. Kinder
 
-* Abenteurer müssen **mindestens 13 Jahre alt** sein.
-* Wenn Sie jünger als das Alter der digitalen Einwilligung in Ihrem Land sind,
-  benötigen Sie zur Erstellung eines Kontos die Einwilligung eines Elternteils
-  oder Erziehungsberechtigten. Dieses Alter beträgt zum Beispiel 13 Jahre in
-  Belgien und Portugal, 14 in Italien und Spanien, 15 in Frankreich und 16 in
-  Deutschland, den Niederlanden, Luxemburg und Irland. Die App fragt bei der
-  Registrierung nach Ihrem Alter und, falls erforderlich, nach einer
-  Bestätigung der elterlichen Einwilligung.
-* Nutzer unterhalb dieses Alters erhalten nur nicht personalisierte Werbung.
-* **Sphinxe müssen nach dem Recht ihres Landes volljährig sein** (von
-  unserem Team anhand eines Ausweisdokuments geprüft). Minderjährige können
-  niemals Enigmas veröffentlichen oder Auszahlungen erhalten.
-* Wenn Sie glauben, dass ein Kind unter 13 Jahren uns personenbezogene Daten
-  übermittelt hat, kontaktieren Sie uns; wir löschen sie.
+* EAST ist **Erwachsenen** vorbehalten: Sie müssen in Ihrem Land volljährig
+  und **mindestens 18 Jahre alt** sein, um EAST zu nutzen, mit einem Konto
+  oder als Gast.
+* Die App fragt einmalig, beim ersten Start, nach Ihrem Geburtsdatum. Wir
+  speichern es nicht: Wir bewahren nur die Tatsache, dass Sie volljährig sind,
+  und Ihr Land auf.
+* Sind Sie jünger, wird Ihr Konto **sofort gelöscht**.
+* **Sphinxe sind Erwachsene**, deren Identität unser Team anhand eines
+  Ausweisdokuments prüft.
+* Wenn Sie glauben, dass uns eine minderjährige Person personenbezogene Daten
+  übermittelt hat, kontaktieren Sie uns unter privacy@barracudapps.com; wir
+  löschen sie.
 
 ## 9. Sicherheit
 

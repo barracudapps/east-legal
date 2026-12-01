@@ -31,11 +31,11 @@ Sfinge**, che è responsabile del contenuto e del premio.
 
 ## 3. Account e requisiti
 
-3.1. Per utilizzare EAST devi avere **almeno 13 anni**. Se hai meno dell'età
-del consenso digitale nel tuo paese (tra 13 e 16 anni a seconda del paese),
-ti serve l'autorizzazione di un genitore o di chi esercita la responsabilità
-genitoriale, che accetta le presenti condizioni per tuo conto ed è responsabile
-del tuo utilizzo di EAST, compresi gli acquisti.
+3.1. EAST è riservato agli adulti. Per utilizzare EAST, sia creando un account
+sia giocando come ospite, devi **aver raggiunto la maggiore età nel tuo paese
+di residenza e avere almeno 18 anni**. L'app lo verifica al primo avvio
+chiedendoti la data di nascita; se non hai raggiunto tale età, il tuo account
+viene cancellato.
 
 3.2. Per diventare una **Sfinge** devi essere maggiorenne secondo la legge del
 tuo paese e superare la nostra verifica dell'identità: invii le foto di un
@@ -64,12 +64,11 @@ obiettivo mentre un enigma è in corso.
 
 4.2. **Gioca in sicurezza e nel rispetto della legge.** Gli enigmi sul
 territorio si svolgono in spazi pubblici. Resti responsabile della tua
-sicurezza e di quella delle persone di cui sei responsabile (i minori devono
-essere accompagnati quando opportuno). Rispetta il codice della strada, la
-proprietà privata, la natura e le persone intorno a te. Non entrare mai in un
-luogo privato senza autorizzazione, non correre mai rischi per raggiungere un
-obiettivo e smetti di giocare se un luogo ti sembra pericoloso, quindi
-segnalalo nell'app.
+sicurezza e di quella delle persone di cui sei responsabile. Rispetta il
+codice della strada, la proprietà privata, la natura e le persone intorno a
+te. Non entrare mai in un luogo privato senza autorizzazione, non correre mai
+rischi per raggiungere un obiettivo e smetti di giocare se un luogo ti sembra
+pericoloso, quindi segnalalo nell'app.
 
 4.3. **Posizione.** Le tappe sul territorio vengono convalidate tramite la
 posizione del tuo dispositivo, solo mentre giochi (vedi l'Informativa sulla
@@ -126,17 +125,17 @@ correggerlo e ripresentarlo senza costi aggiuntivi.
   **consegnarlo al vincitore entro 30 giorni** dalla vittoria, a tue spese
   salvo diversa indicazione nel regolamento dell'enigma;
 * mettere in palio solo premi leciti: **niente denaro, niente cripto-attività,
-  niente buoni regalo convertibili in denaro**, niente armi, alcolici, tabacco,
-  droghe, medicinali, oggetti pericolosi, contraffatti o per adulti, niente
-  animali, nulla la cui vendita sia soggetta a limiti di età se possono giocare
-  dei minori;
+  niente buoni regalo convertibili in denaro**, niente armi, alcolici,
+  tabacco, droghe, medicinali, oggetti pericolosi, contraffatti o per adulti,
+  niente animali, nulla la cui vendita sia soggetta a limiti di età;
 * conservare la prova della consegna e fornirla su richiesta.
 
 6.3. **Contenuti.** I tuoi enigmi, testi e immagini devono essere tuoi o
 utilizzati con autorizzazione, non devono essere illeciti, d'odio,
 discriminatori, violenti, sessuali, diffamatori, ingannevoli o contrari
 all'ordine pubblico, non devono prendere di mira né nominare privati cittadini
-e devono essere adatti a giocatori dai 13 anni in su.
+e devono restare adatti a un pubblico adulto generale (nessun contenuto
+esplicito, d'odio o illecito).
 
 6.4. **Luoghi.** Per le tappe sul territorio devi scegliere **luoghi sicuri e
 leciti**:
@@ -227,10 +226,9 @@ dei partecipanti (risolvere enigmi, ragionare, trovare luoghi), non dal caso.
 8.3. **Vincitore.** Il vincitore è il primo account la cui convalida
 dell'ultima tappa viene registrata dai nostri server (orario del server). Un
 solo premio per enigma, salvo diversa indicazione nel regolamento. Al
-vincitore può essere chiesto di confermare la propria identità e, se ha meno
-dell'età del consenso digitale, l'accordo di un genitore. Gli account che
-hanno violato le presenti condizioni sono squalificati e può essere
-proclamato vincitore il successivo Avventuriero idoneo.
+vincitore può essere chiesto di confermare la propria identità e la propria
+età. Gli account che hanno violato le presenti condizioni sono squalificati e
+può essere proclamato vincitore il successivo Avventuriero idoneo.
 
 8.4. **Consegna.** Il premio è consegnato dalla Sfinge. Agevoliamo il
 contatto ma non garantiamo il premio. Se una Sfinge non consegna, segnalalo:

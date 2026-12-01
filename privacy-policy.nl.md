@@ -28,8 +28,8 @@ verzoeken.
 
 | Categorie | Gegevens | Bron | Wie |
 |---|---|---|---|
-| Account | E-mailadres, wachtwoord (door Firebase Authentication enkel als hash bewaard), technische gebruikers-ID, weergavenaam, optionele avatar, taal, land, leeftijdsbevestiging (en, onder de digitale toestemmingsleeftijd, bevestiging van ouderlijke toestemming) | U | Iedereen |
-| Gastaccount | Enkel een technische gebruikers-ID, als u speelt zonder account | Gegenereerd | Gasten |
+| Account | E-mailadres, wachtwoord (door Firebase Authentication enkel als hash bewaard), technische gebruikers-ID, weergavenaam, optionele avatar, taal, land, bevestiging dat u meerderjarig bent (uw geboortedatum wordt niet bewaard) | U | Iedereen |
+| Gastaccount | Een technische gebruikers-ID, bevestiging dat u meerderjarig bent en uw land (uw geboortedatum wordt niet bewaard), als u speelt zonder account | Gegenereerd | Gasten |
 | Spelverloop | Gestarte en opgeloste enigma's, huidige stap, aantal en tijdstip van pogingen, ontgrendelde hints, manier waarop toegang werd verkregen (gratis, advertentie, pas, aankoop), overwinningen, favoriete enigma's, beoordelingen die u geeft, uw uitnodigingscode en de vrienden die zich ermee inschreven | Gegenereerd door uw gebruik | Avonturiers |
 | Antwoorden | De tekstantwoorden en codes die u indient. De app verstuurt enkel een vingerafdruk (hash) van elk antwoord, die onze database vergelijkt met de opgeslagen vingerafdrukken van de verwachte antwoorden; het antwoord dat u hebt ingetypt, wordt niet bewaard | U | Avonturiers |
 | **Precieze locatie** | De gps-positie van uw toestel, **enkel terwijl u een gelokaliseerde stap speelt**, om na te gaan of u de doelzone hebt bereikt | Uw toestel, met uw toestemming | Avonturiers die fysieke enigma's spelen |
@@ -144,10 +144,6 @@ advertenties op desktop).
   fraudepreventie.
 * Op iOS vraagt EAST geen toestemming via App Tracking Transparency tenzij dat
   vereist is; zonder die toestemming wordt de advertentie-ID niet gedeeld.
-* Gebruikers die hebben aangegeven jonger te zijn dan de digitale
-  toestemmingsleeftijd in hun land, krijgen enkel niet-gepersonaliseerde
-  advertenties, en hun advertentieverzoeken worden dienovereenkomstig
-  gemarkeerd.
 
 Gebruik van gegevens door Google: [Hoe Google informatie gebruikt van sites of
 apps die zijn services gebruiken](https://policies.google.com/technologies/partner-sites).
@@ -243,20 +239,16 @@ prijs als u ons eerst de kans geeft uw bezorgdheid weg te nemen.
 
 ## 8. Kinderen
 
-* Avonturiers moeten **minstens 13 jaar oud** zijn.
-* Bent u jonger dan de digitale toestemmingsleeftijd in uw land, dan hebt u
-  de toestemming van een ouder of wettelijke voogd nodig om een account aan te
-  maken. Die leeftijd is bijvoorbeeld 13 jaar in België en Portugal, 14 in
-  Italië en Spanje, 15 in Frankrijk en 16 in Duitsland, Nederland, Luxemburg en
-  Ierland. De app vraagt uw leeftijd bij de registratie en, waar nodig, een
-  bevestiging van ouderlijke toestemming.
-* Gebruikers onder die leeftijd krijgen enkel niet-gepersonaliseerde
-  advertenties.
-* **Sfinxen moeten meerderjarig zijn** volgens de wet van hun land
-  (gecontroleerd door ons team aan de hand van een identiteitsdocument).
-  Minderjarigen kunnen nooit enigma's publiceren of uitbetalingen ontvangen.
-* Denkt u dat een kind jonger dan 13 jaar ons persoonsgegevens heeft bezorgd,
-  neem dan contact met ons op; we verwijderen ze.
+* EAST is voorbehouden aan **volwassenen**: u moet in uw land meerderjarig
+  zijn, en **minstens 18 jaar oud**, om EAST te gebruiken, met een account of
+  als gast.
+* De app vraagt uw geboortedatum één keer, bij de eerste start. We bewaren die
+  niet: we houden enkel bij dat u meerderjarig bent, en uw land.
+* Bent u jonger, dan wordt uw account **onmiddellijk verwijderd**.
+* **Sfinxen zijn volwassenen** van wie ons team de identiteit controleert aan
+  de hand van een identiteitsdocument.
+* Denkt u dat een minderjarige ons persoonsgegevens heeft bezorgd, neem dan
+  contact met ons op via privacy@barracudapps.com; we verwijderen ze.
 
 ## 9. Beveiliging
 

@@ -31,11 +31,11 @@ zijn Sfinx**, die verantwoordelijk is voor de inhoud en de beloning.
 
 ## 3. Accounts en voorwaarden om deel te nemen
 
-3.1. U moet **minstens 13 jaar oud** zijn om EAST te gebruiken. Bent u jonger
-dan de digitale toestemmingsleeftijd in uw land (tussen 13 en 16 jaar,
-afhankelijk van het land), dan hebt u de toestemming nodig van een ouder of
-wettelijke voogd, die deze voorwaarden in uw naam aanvaardt en
-verantwoordelijk is voor uw gebruik van EAST, inclusief aankopen.
+3.1. EAST is voorbehouden aan volwassenen. U moet **meerderjarig zijn in uw
+land van verblijf, en minstens 18 jaar oud**, om EAST te gebruiken, of u nu
+een account aanmaakt of als gast speelt. De app controleert dit bij de eerste
+start door naar uw geboortedatum te vragen; bent u jonger, dan wordt uw
+account verwijderd.
 
 3.2. Om **Sfinx** te worden, moet u meerderjarig zijn volgens de wet van uw
 land en onze identiteitsverificatie doorstaan: u bezorgt ons foto's van een
@@ -64,11 +64,11 @@ een enigma loopt, is niet toegestaan.
 
 4.2. **Blijf veilig en respecteer de wet.** Fysieke enigma's vinden plaats in
 de openbare ruimte. U blijft verantwoordelijk voor uw eigen veiligheid en die
-van de personen voor wie u verantwoordelijk bent (minderjarigen moeten waar
-nodig begeleid worden). Respecteer de verkeersregels, privé-eigendom, de
-natuur en de mensen om u heen. Betreed nooit een privéterrein zonder
-toestemming, neem nooit risico's om een doel te bereiken en stop met spelen
-als een plek gevaarlijk lijkt — en meld dat dan in de app.
+van de personen voor wie u verantwoordelijk bent. Respecteer de
+verkeersregels, privé-eigendom, de natuur en de mensen om u heen. Betreed
+nooit een privéterrein zonder toestemming, neem nooit risico's om een doel te
+bereiken en stop met spelen als een plek gevaarlijk lijkt — en meld dat dan in
+de app.
 
 4.3. **Locatie.** Fysieke stappen worden gevalideerd met de positie van uw
 toestel, enkel terwijl u speelt (zie het privacybeleid). Gps-onnauwkeurigheden
@@ -128,14 +128,15 @@ verbeteren en opnieuw indienen.
   cryptoactiva, geen cadeaubonnen die in geld kunnen worden omgezet**, geen
   wapens, alcohol, tabak, drugs, geneesmiddelen, gevaarlijke, nagemaakte of
   erotische artikelen, geen dieren, niets waarvan de verkoop aan een
-  leeftijdsgrens gebonden is als minderjarigen kunnen spelen;
+  leeftijdsgrens gebonden is;
 * een bewijs van levering te bewaren en het op verzoek voor te leggen.
 
 6.3. **Inhoud.** Uw enigma's, teksten en afbeeldingen moeten van uzelf zijn of
 met toestemming worden gebruikt, mogen niet illegaal, haatdragend,
 discriminerend, gewelddadig, seksueel, lasterlijk, misleidend of in strijd met
-de openbare orde zijn, mogen geen privépersonen viseren of bij naam noemen,
-en moeten geschikt zijn voor spelers vanaf 13 jaar.
+de openbare orde zijn, mogen geen privépersonen viseren of bij naam noemen, en
+moeten geschikt blijven voor een algemeen volwassen publiek (geen expliciete,
+haatdragende of illegale inhoud).
 
 6.4. **Locaties.** Voor fysieke stappen moet u **veilige en wettige plaatsen**
 kiezen:
@@ -228,10 +229,9 @@ deelnemers (raadsels oplossen, redeneren, plaatsen vinden), niet van toeval.
 8.3. **Winnaar.** De winnaar is het eerste account waarvan de validatie van de
 laatste stap door onze servers wordt geregistreerd (servertijd). Er is één
 beloning per enigma, tenzij de regels anders bepalen. De winnaar kan worden
-gevraagd zijn of haar identiteit te bevestigen en, indien jonger dan de
-digitale toestemmingsleeftijd, de instemming van een ouder voor te leggen.
-Accounts die deze voorwaarden hebben geschonden, worden uitgesloten en de
-volgende in aanmerking komende Avonturier kan tot winnaar worden uitgeroepen.
+gevraagd zijn of haar identiteit en leeftijd te bevestigen. Accounts die deze
+voorwaarden hebben geschonden, worden uitgesloten en de volgende in aanmerking
+komende Avonturier kan tot winnaar worden uitgeroepen.
 
 8.4. **Levering.** De Sfinx levert de beloning. Wij vergemakkelijken het
 contact, maar garanderen de beloning niet. Levert een Sfinx niet, meld het

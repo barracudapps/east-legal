@@ -31,11 +31,11 @@ Sphinx**, responsable de son contenu et de sa récompense.
 
 ## 3. Comptes et conditions d'accès
 
-3.1. Vous devez avoir **au moins 13 ans** pour utiliser EAST. Si vous avez
-moins que l'âge du consentement numérique de votre pays (entre 13 et 16 ans
-selon le pays), vous devez avoir l'accord d'un parent ou tuteur légal, qui
-accepte les présentes conditions en votre nom et répond de votre utilisation
-d'EAST, achats compris.
+3.1. EAST est réservé aux adultes. Vous devez **avoir atteint l'âge de la
+majorité dans votre pays de résidence, et avoir au moins 18 ans**, pour
+utiliser EAST, que vous créiez un compte ou jouiez en invité. L'app le vérifie
+au premier lancement en vous demandant votre date de naissance ; si vous
+n'avez pas cet âge, votre compte est supprimé.
 
 3.2. Pour devenir **Sphinx**, vous devez être majeur selon la loi de votre pays
 et réussir notre vérification d'identité : vous envoyez des photos d'une pièce
@@ -63,14 +63,13 @@ entente avec le Sphinx d'une énigme à laquelle vous jouez. Publier des
 réponses ou l'emplacement d'une cible pendant qu'une énigme est en cours n'est
 pas autorisé.
 
-4.2. **Restez prudent et respectez la loi.** Les énigmes physiques se déroulent
-dans des espaces publics. Vous restez responsable de votre sécurité et de
-celle des personnes dont vous avez la charge (les mineurs doivent être
-accompagnés lorsque c'est approprié). Respectez le code de la route, la
-propriété privée, la nature et les personnes autour de vous. N'entrez jamais
-dans un lieu privé sans autorisation, ne prenez aucun risque pour atteindre
-une cible et arrêtez de jouer si un lieu vous semble dangereux — signalez-le
-alors dans l'app.
+4.2. **Restez prudent et respectez la loi.** Les énigmes physiques se
+déroulent dans des espaces publics. Vous restez responsable de votre sécurité
+et de celle des personnes dont vous avez la charge. Respectez le code de la
+route, la propriété privée, la nature et les personnes autour de vous.
+N'entrez jamais dans un lieu privé sans autorisation, ne prenez aucun risque
+pour atteindre une cible et arrêtez de jouer si un lieu vous semble dangereux
+— signalez-le alors dans l'app.
 
 4.3. **Localisation.** Les étapes physiques sont validées grâce à la position
 de votre appareil, uniquement pendant que vous jouez (voir la politique de
@@ -130,14 +129,15 @@ nouveau sans frais supplémentaires.
 * ne proposer que des récompenses licites : **ni argent, ni cryptoactifs, ni
   cartes cadeaux convertibles en argent**, ni armes, alcool, tabac, drogues,
   médicaments, objets dangereux, contrefaits ou pour adultes, ni animaux, ni
-  rien dont la vente est limitée par l'âge si des mineurs peuvent jouer ;
+  rien dont la vente est limitée par l'âge ;
 * conserver une preuve de remise et la fournir sur demande.
 
 6.3. **Contenu.** Vos énigmes, textes et images doivent être les vôtres ou
 utilisés avec autorisation ; ils ne peuvent être illicites, haineux,
 discriminatoires, violents, sexuels, diffamatoires, trompeurs ou contraires à
-l'ordre public, ne peuvent viser ou nommer des particuliers et doivent
-convenir à des joueurs à partir de 13 ans.
+l'ordre public, ne peuvent viser ou nommer des particuliers et doivent rester
+adaptés à un public adulte général (aucun contenu explicite, haineux ou
+illicite).
 
 6.4. **Lieux.** Pour les étapes physiques, vous devez choisir des **lieux sûrs
 et licites** :
@@ -230,10 +230,9 @@ du hasard.
 8.3. **Gagnant.** Le gagnant est le premier compte dont la validation de la
 dernière étape est enregistrée par nos serveurs (heure du serveur). Une seule
 récompense par énigme sauf mention contraire du règlement. Le gagnant peut
-être invité à confirmer son identité et, s'il est sous l'âge du consentement
-numérique, l'accord d'un parent. Les comptes ayant enfreint les présentes
-conditions sont disqualifiés et l'Aventurier éligible suivant peut être
-déclaré gagnant.
+être invité à confirmer son identité et son âge. Les comptes ayant enfreint
+les présentes conditions sont disqualifiés et l'Aventurier éligible suivant
+peut être déclaré gagnant.
 
 8.4. **Remise.** Le Sphinx remet la récompense. Nous facilitons la mise en
 relation mais ne garantissons pas la récompense. Si un Sphinx ne la remet pas,

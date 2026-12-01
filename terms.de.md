@@ -32,11 +32,11 @@ Sphinx veranstaltet**, die für dessen Inhalt und Belohnung verantwortlich ist.
 
 ## 3. Konten und Teilnahmevoraussetzungen
 
-3.1. Sie müssen **mindestens 13 Jahre alt** sein, um EAST zu nutzen. Wenn Sie
-jünger als das Alter der digitalen Einwilligung in Ihrem Land sind (je nach
-Land zwischen 13 und 16 Jahren), benötigen Sie die Erlaubnis eines Elternteils
-oder Erziehungsberechtigten, der diese Bedingungen in Ihrem Namen akzeptiert
-und für Ihre Nutzung von EAST, einschließlich Käufen, verantwortlich ist.
+3.1. EAST ist Erwachsenen vorbehalten. Sie müssen **in Ihrem Wohnsitzland
+volljährig und mindestens 18 Jahre alt** sein, um EAST zu nutzen, ob Sie ein
+Konto erstellen oder als Gast spielen. Die App prüft dies beim ersten Start,
+indem sie nach Ihrem Geburtsdatum fragt; sind Sie jünger, wird Ihr Konto
+gelöscht.
 
 3.2. Um **Sphinx** zu werden, müssen Sie nach dem Recht Ihres Landes
 volljährig sein und unsere Identitätsprüfung bestehen: Sie übermitteln Fotos
@@ -66,8 +66,7 @@ veröffentlichen, solange ein Enigma läuft, ist nicht erlaubt.
 
 4.2. **Sicher bleiben und Gesetze achten.** Physische Enigmas finden im
 öffentlichen Raum statt. Sie bleiben für Ihre eigene Sicherheit und die der
-Personen verantwortlich, für die Sie Verantwortung tragen (Minderjährige
-sollten gegebenenfalls begleitet werden). Achten Sie die
+Personen verantwortlich, für die Sie Verantwortung tragen. Achten Sie die
 Straßenverkehrsordnung, fremdes Eigentum, die Natur und die Menschen in Ihrer
 Umgebung. Betreten Sie niemals ein Privatgrundstück ohne Erlaubnis, gehen Sie
 niemals Risiken ein, um ein Ziel zu erreichen, und hören Sie auf zu spielen,
@@ -130,19 +129,19 @@ sich:
 * die Belohnung tatsächlich zu besitzen oder liefern zu können und sie **dem
   Gewinner innerhalb von 30 Tagen** nach dem Sieg **zu liefern**, auf eigene
   Kosten, sofern die Regeln des Enigmas nichts anderes vorsehen;
-* nur rechtmäßige Belohnungen anzubieten: **kein Bargeld, keine
-  Kryptowerte, keine in Geld umtauschbaren Gutscheine**, keine Waffen,
-  Alkohol, Tabak, Drogen, Arzneimittel, gefährlichen, gefälschten oder
-  erotischen Artikel, keine Tiere, nichts, dessen Verkauf altersbeschränkt
-  ist, wenn Minderjährige mitspielen können;
+* nur rechtmäßige Belohnungen anzubieten: **kein Bargeld, keine Kryptowerte,
+  keine in Geld umtauschbaren Gutscheine**, keine Waffen, Alkohol, Tabak,
+  Drogen, Arzneimittel, gefährlichen, gefälschten oder erotischen Artikel,
+  keine Tiere, nichts, dessen Verkauf altersbeschränkt ist;
 * einen Liefernachweis aufzubewahren und auf Anfrage vorzulegen.
 
 6.3. **Inhalte.** Ihre Enigmas, Texte und Bilder müssen von Ihnen stammen oder
 mit Erlaubnis verwendet werden, dürfen nicht rechtswidrig, hasserfüllt,
 diskriminierend, gewalttätig, sexuell, ehrverletzend, irreführend oder gegen
 die öffentliche Ordnung gerichtet sein, dürfen keine Privatpersonen ins Visier
-nehmen oder namentlich nennen und müssen für Spielende ab 13 Jahren geeignet
-sein.
+nehmen oder namentlich nennen und müssen für ein allgemeines erwachsenes
+Publikum geeignet bleiben (keine expliziten, hasserfüllten oder rechtswidrigen
+Inhalte).
 
 6.4. **Orte.** Für physische Schritte müssen Sie **sichere und rechtmäßige
 Orte** wählen:
@@ -236,12 +235,11 @@ ein Kauf ist nicht erforderlich. Das Ergebnis hängt ausschließlich von der
 Geschicklichkeit der Teilnehmenden ab (Rätsel lösen, logisch denken, Orte
 finden), nicht vom Zufall.
 
-8.3. **Gewinner.** Gewinner ist das erste Konto, dessen Validierung des letzten
-Schritts von unseren Servern erfasst wird (Serverzeit). Pro Enigma gibt es
-eine Belohnung, sofern die Regeln nichts anderes vorsehen. Der Gewinner kann
-aufgefordert werden, seine Identität zu bestätigen und, falls jünger als das
-Alter der digitalen Einwilligung, die Zustimmung eines Elternteils
-nachzuweisen. Konten, die gegen diese Bedingungen verstoßen haben, werden
+8.3. **Gewinner.** Gewinner ist das erste Konto, dessen Validierung des
+letzten Schritts von unseren Servern erfasst wird (Serverzeit). Pro Enigma
+gibt es eine Belohnung, sofern die Regeln nichts anderes vorsehen. Der
+Gewinner kann aufgefordert werden, seine Identität und sein Alter zu
+bestätigen. Konten, die gegen diese Bedingungen verstoßen haben, werden
 disqualifiziert, und der nächste teilnahmeberechtigte Abenteurer kann zum
 Gewinner erklärt werden.
 

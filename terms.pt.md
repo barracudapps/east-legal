@@ -30,11 +30,11 @@ Esfinge**, que é responsável pelo respetivo conteúdo e recompensa.
 
 ## 3. Contas e requisitos
 
-3.1. Tem de ter **pelo menos 13 anos** para utilizar o EAST. Se tiver idade
-inferior à idade de consentimento digital do seu país (entre 13 e 16 anos,
-consoante o país), precisa da autorização de um dos pais ou do representante
-legal, que aceita estes termos em seu nome e é responsável pela sua utilização
-do EAST, incluindo as compras.
+3.1. O EAST está reservado a adultos. Para utilizar o EAST, quer crie uma
+conta quer jogue como convidado, tem de **ter atingido a maioridade no seu
+país de residência e ter pelo menos 18 anos**. A aplicação verifica-o no
+primeiro arranque pedindo a sua data de nascimento; se tiver menos dessa
+idade, a sua conta é apagada.
 
 3.2. Para se tornar **Esfinge**, tem de ser maior de idade segundo a lei do seu
 país e concluir a nossa verificação de identidade: envia fotografias de um
@@ -63,11 +63,10 @@ enigma estiver a decorrer.
 
 4.2. **Mantenha-se em segurança e respeite a lei.** Os enigmas no terreno
 decorrem em espaços públicos. Continua responsável pela sua própria segurança
-e pela das pessoas a seu cargo (os menores devem ser acompanhados quando
-adequado). Respeite o código da estrada, a propriedade privada, a natureza e
-as pessoas à sua volta. Nunca entre num local privado sem autorização, nunca
-corra riscos para alcançar um alvo e pare de jogar se um local lhe parecer
-perigoso — e denuncie-o na aplicação.
+e pela das pessoas a seu cargo. Respeite o código da estrada, a propriedade
+privada, a natureza e as pessoas à sua volta. Nunca entre num local privado
+sem autorização, nunca corra riscos para alcançar um alvo e pare de jogar se
+um local lhe parecer perigoso — e denuncie-o na aplicação.
 
 4.3. **Localização.** As etapas no terreno são validadas através da posição do
 seu dispositivo, apenas enquanto joga (ver a Política de Privacidade). O GPS
@@ -124,15 +123,14 @@ corrigi-lo e submetê-lo de novo sem custos adicionais.
 * oferecer apenas recompensas lícitas: **nada de dinheiro, criptoativos ou
   cartões-presente convertíveis em dinheiro**, nem armas, álcool, tabaco,
   drogas, medicamentos, artigos perigosos, contrafeitos ou para adultos, nem
-  animais, nem nada cuja venda esteja restringida por idade se houver menores
-  a jogar;
+  animais, nem nada cuja venda esteja restringida por idade;
 * guardar prova da entrega e apresentá-la quando lhe for pedida.
 
-6.3. **Conteúdos.** Os seus enigmas, textos e imagens têm de ser seus ou usados
-com autorização, e não podem ser ilícitos, de ódio, discriminatórios,
+6.3. **Conteúdos.** Os seus enigmas, textos e imagens têm de ser seus ou
+usados com autorização, e não podem ser ilícitos, de ódio, discriminatórios,
 violentos, sexuais, difamatórios, enganosos ou contrários à ordem pública, não
-podem visar nem nomear particulares e têm de ser adequados a jogadores a
-partir dos 13 anos.
+podem visar nem nomear particulares e têm de continuar adequados a um público
+adulto geral (sem conteúdo explícito, de ódio ou ilícito).
 
 6.4. **Locais.** Para as etapas no terreno, tem de escolher **locais seguros e
 lícitos**:
@@ -219,13 +217,12 @@ necessária nenhuma compra. O resultado depende apenas da perícia dos
 participantes (resolver enigmas, raciocinar, encontrar locais), e não da
 sorte.
 
-8.3. **Vencedor.** O vencedor é a primeira conta cuja validação da última etapa
-é registada pelos nossos servidores (hora do servidor). Apenas uma recompensa
-por enigma, salvo disposição em contrário no regulamento. Pode ser pedido ao
-vencedor que confirme a sua identidade e, se tiver idade inferior à idade de
-consentimento digital, o acordo de um dos pais. As contas que tenham violado
-estes termos são desclassificadas e o Aventureiro elegível seguinte pode ser
-declarado vencedor.
+8.3. **Vencedor.** O vencedor é a primeira conta cuja validação da última
+etapa é registada pelos nossos servidores (hora do servidor). Apenas uma
+recompensa por enigma, salvo disposição em contrário no regulamento. Pode ser
+pedido ao vencedor que confirme a sua identidade e a sua idade. As contas que
+tenham violado estes termos são desclassificadas e o Aventureiro elegível
+seguinte pode ser declarado vencedor.
 
 8.4. **Entrega.** A Esfinge entrega a recompensa. Facilitamos o contacto, mas
 não garantimos a recompensa. Se uma Esfinge não a entregar, denuncie-o:
