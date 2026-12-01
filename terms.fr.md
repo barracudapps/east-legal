@@ -1,6 +1,6 @@
 # EAST — Conditions d'utilisation
 
-_Dernière mise à jour : 30 novembre 2026_
+_Dernière mise à jour : 1er décembre 2026_
 
 Les présentes conditions régissent l'utilisation de l'application EAST et des
 services associés (« EAST », « la plateforme »). En créant un compte ou en
@@ -79,16 +79,18 @@ est fixé par le Sphinx.
 
 ## 5. Accès gratuit, publicités et achats
 
-5.1. **Aucun achat n'est jamais nécessaire pour jouer ou pour gagner.** Chaque
-énigme peut être débloquée gratuitement ou en regardant des publicités
-récompensées, et chaque indice est révélé gratuitement après un délai. Les
-achats permettent seulement d'aller plus vite ou d'éviter les publicités ;
-ils n'augmentent jamais vos chances d'être déclaré gagnant au-delà du temps
-gagné sur les indices.
+5.1. **Aucun achat n'est jamais nécessaire pour jouer ou pour gagner, et rien
+de ce qui s'achète n'aide à gagner un lot.** Les énigmes avec récompense
+n'acceptent aucun achat : elles se débloquent gratuitement ou avec des
+vidéos récompensées, et leurs indices se révèlent gratuitement après un
+délai, avec des vidéos récompensées ou avec des jetons gratuits (gagnés avec
+les vidéos et les invitations). Les éléments achetés (pass, jetons achetés)
+ne servent que sur les énigmes sans lot, jouées pour le plaisir.
 
-5.2. Éléments payants : pass d'énigme (une énigme, tous les indices d'un coup),
-packs d'indices, pass saison (abonnement mensuel) et, pour les Sphinx, frais
-de publication. Les prix sont affichés dans l'app, TVA comprise.
+5.2. Éléments payants : pass d'énigme et packs d'indices (énigmes sans lot
+uniquement), pass saison de 30 jours (énigmes sans lot uniquement), dons à
+EAST et, pour les Sphinx, frais de publication. Les prix sont affichés dans
+l'app, TVA comprise.
 
 5.3. Les achats ne sont disponibles que sur Android, iOS et macOS, et sont
 traités par Google Play ou l'App Store selon leurs conditions. Rien ne peut

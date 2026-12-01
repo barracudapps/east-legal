@@ -1,6 +1,6 @@
 # EAST — Terms of Use
 
-_Last updated: 30 November 2026_
+_Last updated: 1 December 2026_
 
 These terms govern the use of the EAST application and related services
 ("EAST", "the platform"). By creating an account or using EAST, you accept
@@ -72,15 +72,17 @@ the tolerance radius is set by the Sphinx.
 
 ## 5. Free access, ads and purchases
 
-5.1. **No purchase is ever necessary to play or to win.** Every enigma can be
-unlocked for free or by watching rewarded ads, and every hint is revealed for
-free after a delay. Purchases only let you go faster or avoid ads; they
-never increase your chances of being declared winner beyond the time saved
-on hints.
+5.1. **No purchase is ever necessary to play or to win, and nothing bought
+helps to win a prize.** Enigmas with a reward accept no purchase at all:
+they are unlocked for free or with rewarded videos, and their hints are
+revealed for free after a delay, with rewarded videos or with free tokens
+(earned with videos and invitations). Bought items (passes, bought tokens)
+only work on enigmas without a prize, played just for fun.
 
-5.2. Paid items: enigma passes (one enigma, all hints at once), hint packs,
-season pass (monthly subscription) and, for Sphinxes, publication fees.
-Prices are shown in the app, VAT included.
+5.2. Paid items: enigma passes and hint packs (enigmas without a prize only),
+the 30-day season pass (enigmas without a prize only), donations to EAST
+and, for Sphinxes, publication fees. Prices are shown in the app, VAT
+included.
 
 5.3. Purchases are available on Android, iOS and macOS only, and are
 processed by Google Play or the App Store under their terms. Nothing can be

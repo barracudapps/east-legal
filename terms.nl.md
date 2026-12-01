@@ -1,6 +1,6 @@
 # EAST — Gebruiksvoorwaarden
 
-_Laatst bijgewerkt: 30 november 2026_
+_Laatst bijgewerkt: 1 december 2026_
 
 Deze voorwaarden regelen het gebruik van de EAST-applicatie en de bijbehorende
 diensten ("EAST", "het platform"). Door een account aan te maken of EAST te
@@ -76,15 +76,18 @@ zijn mogelijk; de tolerantiestraal wordt door de Sfinx bepaald.
 
 ## 5. Gratis toegang, advertenties en aankopen
 
-5.1. **Een aankoop is nooit nodig om te spelen of te winnen.** Elk enigma kan
-gratis of door het bekijken van beloonde advertenties worden ontgrendeld, en
-elke hint wordt na een wachttijd gratis onthuld. Aankopen laten u enkel
-sneller gaan of advertenties vermijden; ze vergroten uw kans om tot winnaar te
-worden uitgeroepen nooit, behalve door de tijd die u op hints wint.
+5.1. **Een aankoop is nooit nodig om te spelen of te winnen, en niets wat u
+koopt helpt om een prijs te winnen.** Enigma's met een beloning aanvaarden
+geen enkele aankoop: ze worden gratis of met beloonde video's ontgrendeld, en
+hun hints worden gratis onthuld na een wachttijd, met beloonde video's of met
+gratis munten (verdiend met video's en uitnodigingen). Gekochte items
+(passen, gekochte munten) werken alleen op enigma's zonder prijs, gespeeld
+voor de lol.
 
-5.2. Betalende items: enigmapassen (één enigma, alle hints tegelijk),
-hintpakketten, seizoenspas (maandelijks abonnement) en, voor Sfinxen,
-publicatievergoedingen. Prijzen worden in de app getoond, inclusief btw.
+5.2. Betalende items: enigmapassen en hintpakketten (alleen enigma's zonder
+prijs), seizoenspas van 30 dagen (alleen enigma's zonder prijs), donaties aan
+EAST en, voor Sfinxen, publicatievergoedingen. Prijzen worden in de app
+getoond, inclusief btw.
 
 5.3. Aankopen zijn enkel beschikbaar op Android, iOS en macOS en worden
 verwerkt door Google Play of de App Store onder hun voorwaarden. In de versies

@@ -1,6 +1,6 @@
 # EAST — Condiciones de uso
 
-_Última actualización: 30 de noviembre de 2026_
+_Última actualización: 1 de diciembre de 2026_
 
 Estas condiciones regulan el uso de la aplicación EAST y de sus servicios
 relacionados ("EAST", "la plataforma"). Al crear una cuenta o utilizar EAST,
@@ -76,16 +76,17 @@ GPS puede ser impreciso; el radio de tolerancia lo fija la Esfinge.
 
 ## 5. Acceso gratuito, publicidad y compras
 
-5.1. **Nunca es necesario comprar nada para jugar o ganar.** Todos los enigmas
-pueden desbloquearse gratis o viendo anuncios con recompensa, y todas las
-pistas se revelan gratis tras un plazo. Las compras solo le permiten avanzar
-más rápido o evitar la publicidad; nunca aumentan sus posibilidades de ser
-declarado ganador más allá del tiempo ahorrado en las pistas.
+5.1. **Nunca es necesario comprar nada para jugar o ganar, y nada de lo que
+se compra ayuda a ganar un premio.** Los enigmas con recompensa no aceptan
+ninguna compra: se desbloquean gratis o con vídeos con recompensa, y sus
+pistas se revelan gratis tras un plazo, con vídeos con recompensa o con fichas
+gratis (ganadas con vídeos e invitaciones). Los artículos comprados (pases,
+fichas compradas) solo sirven en enigmas sin premio, jugados por diversión.
 
-5.2. Artículos de pago: pases de enigma (un enigma, todas las pistas de una
-vez), paquetes de pistas, pase de temporada (suscripción mensual) y, para las
-Esfinges, tarifas de publicación. Los precios se indican en la aplicación, IVA
-incluido.
+5.2. Artículos de pago: pases de enigma y paquetes de pistas (solo enigmas
+sin premio), pase de temporada de 30 días (solo enigmas sin premio),
+donaciones a EAST y, para las Esfinges, tarifas de publicación. Los precios
+se indican en la aplicación, IVA incluido.
 
 5.3. Las compras solo están disponibles en Android, iOS y macOS, y las
 gestionan Google Play o el App Store con arreglo a sus condiciones. Por ahora,

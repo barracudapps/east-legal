@@ -1,6 +1,6 @@
 # EAST — Condizioni d'uso
 
-_Ultimo aggiornamento: 30 novembre 2026_
+_Ultimo aggiornamento: 1° dicembre 2026_
 
 Le presenti condizioni disciplinano l'uso dell'applicazione EAST e dei servizi
 collegati ("EAST", "la piattaforma"). Creando un account o utilizzando EAST, le
@@ -78,16 +78,18 @@ dalla Sfinge.
 
 ## 5. Accesso gratuito, pubblicità e acquisti
 
-5.1. **Nessun acquisto è mai necessario per giocare o vincere.** Ogni enigma
-può essere sbloccato gratuitamente o guardando annunci con ricompensa, e ogni
-indizio viene rivelato gratuitamente dopo un certo tempo. Gli acquisti ti
-permettono solo di andare più veloce o di evitare la pubblicità; non aumentano
-mai le tue probabilità di essere proclamato vincitore oltre al tempo
-risparmiato sugli indizi.
+5.1. **Nessun acquisto è mai necessario per giocare o vincere, e nulla di ciò
+che si acquista aiuta a vincere un premio.** Gli enigmi con premio non
+accettano alcun acquisto: si sbloccano gratuitamente o con video con
+ricompensa, e i loro indizi vengono rivelati gratuitamente dopo un certo
+tempo, con video con ricompensa o con gettoni gratuiti (guadagnati con video
+e inviti). Gli articoli acquistati (pass, gettoni acquistati) valgono solo
+per gli enigmi senza premio, giocati per divertimento.
 
-5.2. Articoli a pagamento: pass enigma (un enigma, tutti gli indizi subito),
-pacchetti di indizi, pass stagionale (abbonamento mensile) e, per le Sfingi,
-tasse di pubblicazione. I prezzi sono indicati nell'app, IVA inclusa.
+5.2. Articoli a pagamento: pass enigma e pacchetti di indizi (solo enigmi
+senza premio), pass stagionale di 30 giorni (solo enigmi senza premio),
+donazioni a EAST e, per le Sfingi, tasse di pubblicazione. I prezzi sono
+indicati nell'app, IVA inclusa.
 
 5.3. Gli acquisti sono disponibili solo su Android, iOS e macOS e sono gestiti
 da Google Play o dall'App Store secondo le rispettive condizioni. Per il

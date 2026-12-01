@@ -1,6 +1,6 @@
 # EAST — Termos de Utilização
 
-_Última atualização: 30 de novembro de 2026_
+_Última atualização: 1 de dezembro de 2026_
 
 Estes termos regem a utilização da aplicação EAST e dos serviços associados
 ("EAST", "a plataforma"). Ao criar uma conta ou ao utilizar o EAST, aceita-os.
@@ -75,16 +75,18 @@ pode ter imprecisões; o raio de tolerância é definido pela Esfinge.
 
 ## 5. Acesso gratuito, anúncios e compras
 
-5.1. **Nenhuma compra é alguma vez necessária para jogar ou para ganhar.**
-Todos os enigmas podem ser desbloqueados gratuitamente ou vendo anúncios
-recompensados, e todas as pistas são reveladas gratuitamente após algum
-tempo. As compras apenas permitem avançar mais depressa ou evitar anúncios;
-nunca aumentam as suas hipóteses de ser declarado vencedor para além do tempo
-poupado nas pistas.
+5.1. **Nenhuma compra é alguma vez necessária para jogar ou para ganhar, e
+nada do que se compra ajuda a ganhar um prémio.** Os enigmas com prémio não
+aceitam nenhuma compra: são desbloqueados gratuitamente ou com vídeos
+recompensados, e as suas pistas são reveladas gratuitamente após algum tempo,
+com vídeos recompensados ou com fichas grátis (ganhas com vídeos e
+convites). Os artigos comprados (passes, fichas compradas) só servem nos
+enigmas sem prémio, jogados por diversão.
 
-5.2. Artigos pagos: passes de enigma (um enigma, todas as pistas de uma vez),
-pacotes de pistas, passe de temporada (subscrição mensal) e, para as Esfinges,
-taxas de publicação. Os preços são indicados na aplicação, com IVA incluído.
+5.2. Artigos pagos: passes de enigma e pacotes de pistas (apenas enigmas sem
+prémio), passe de temporada de 30 dias (apenas enigmas sem prémio), donativos
+ao EAST e, para as Esfinges, taxas de publicação. Os preços são indicados na
+aplicação, com IVA incluído.
 
 5.3. As compras estão disponíveis apenas no Android, iOS e macOS e são
 processadas pelo Google Play ou pela App Store, nos termos destes. Por agora,

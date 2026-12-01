@@ -1,6 +1,6 @@
 # EAST — Nutzungsbedingungen
 
-_Zuletzt aktualisiert: 30. November 2026_
+_Zuletzt aktualisiert: 1. Dezember 2026_
 
 Diese Bedingungen regeln die Nutzung der Anwendung EAST und der damit
 verbundenen Dienste („EAST“, „die Plattform“). Mit der Erstellung eines Kontos
@@ -79,17 +79,18 @@ GPS-Ungenauigkeiten sind möglich; den Toleranzradius legt die Sphinx fest.
 
 ## 5. Kostenloser Zugang, Werbung und Käufe
 
-5.1. **Ein Kauf ist niemals erforderlich, um zu spielen oder zu gewinnen.**
-Jedes Enigma kann kostenlos oder durch das Ansehen belohnter Werbung
-freigeschaltet werden, und jeder Hinweis wird nach einer Wartezeit kostenlos
-freigegeben. Käufe ermöglichen nur ein schnelleres Vorankommen oder den
-Verzicht auf Werbung; sie erhöhen Ihre Chancen, zum Gewinner erklärt zu
-werden, über die bei Hinweisen gesparte Zeit hinaus niemals.
+5.1. **Ein Kauf ist niemals erforderlich, um zu spielen oder zu gewinnen, und
+nichts Gekauftes hilft, einen Preis zu gewinnen.** Enigmas mit Belohnung
+akzeptieren keinerlei Kauf: Sie werden kostenlos oder mit belohnten Videos
+freigeschaltet, und ihre Hinweise werden kostenlos nach einer Wartezeit, mit
+belohnten Videos oder mit Gratismünzen (verdient mit Videos und Einladungen)
+freigegeben. Gekaufte Angebote (Pässe, gekaufte Münzen) gelten nur für
+Enigmas ohne Preis, die zum Spaß gespielt werden.
 
-5.2. Kostenpflichtige Angebote: Enigma-Pässe (ein Enigma, alle Hinweise auf
-einmal), Hinweispakete, Saisonpass (monatliches Abonnement) und, für Sphinxe,
-Veröffentlichungsgebühren. Die Preise werden in der App inklusive
-Umsatzsteuer angezeigt.
+5.2. Kostenpflichtige Angebote: Enigma-Pässe und Hinweispakete (nur Enigmas
+ohne Preis), 30-Tage-Saisonpass (nur Enigmas ohne Preis), Spenden an EAST
+und, für Sphinxe, Veröffentlichungsgebühren. Die Preise werden in der App
+inklusive Umsatzsteuer angezeigt.
 
 5.3. Käufe sind nur unter Android, iOS und macOS möglich und werden von
 Google Play bzw. dem App Store nach deren Bedingungen abgewickelt. In den
