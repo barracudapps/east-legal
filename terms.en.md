@@ -10,7 +10,7 @@ them. Please also read our [Privacy Policy](privacy-policy.en.md).
 
 EAST is published by **Barracud'Apps SRL**, Place de l'Université 16/404,
 1348 Louvain-la-Neuve, Belgium, company and VAT number BE0713756187
-("we", "us"). Contact: support@barracudapps.com.
+("we", "us"). Contact: contact@barracudapps.com.
 
 ## 2. What EAST is
 
@@ -45,7 +45,7 @@ by law.
 
 3.3. You must give accurate information, keep your password confidential and
 have only one account. You are responsible for activity on your account. Tell
-us immediately at support@barracudapps.com if you suspect misuse.
+us immediately at contact@barracudapps.com if you suspect misuse.
 
 3.4. You can play as a guest without an account; your progress is then tied to
 your device and may be lost. A guest cannot win a reward until they create an
@@ -170,7 +170,7 @@ network fees. Publication fees are not shared.
 
 7.2. Shares are computed once a month. Revenue is credited only once we have
 actually received it and, for purchases, checked them against the Google Play
-and App Store reports (for ads, after the monthly report from Google).
+and App Store reports (for ads, after the monthly report from Unity).
 Purchases that cannot be checked, or that are refunded or fraudulent,
 generate no share. Each amount is held **30 days**, then
 90 % becomes available and 10 % is kept as a reserve for **90 days** to cover
@@ -228,13 +228,13 @@ only, with your agreement for content), suspend or remove any content that
 breaks these terms or the law.
 
 9.2. Anyone can report content or a dangerous location using the "Report"
-button or at support@barracudapps.com. We process reports diligently and, as
+button or at contact@barracudapps.com. We process reports diligently and, as
 required by the EU Digital Services Act, we inform the person concerned of
 our decision and its reasons, and offer an internal complaint procedure
 (reply to the decision message within 6 months).
 
 9.3. Our single point of contact for authorities and users under the Digital
-Services Act is support@barracudapps.com (languages: French, English,
+Services Act is contact@barracudapps.com (languages: French, English,
 Dutch).
 
 ## 10. Suspension and termination
@@ -277,7 +277,7 @@ district of **Walloon Brabant** (Belgium) have jurisdiction. If you are a
 consumer, you keep the protection of the mandatory rules of the country where
 you live and may also bring a claim before the courts of that country.
 
-Before going to court, please contact support@barracudapps.com. Consumers
+Before going to court, please contact contact@barracudapps.com. Consumers
 residing in Belgium can also contact the Consumer Mediation Service
 (Service de Médiation pour le Consommateur / Consumentenombudsdienst,
 www.mediationconsommateur.be).
@@ -285,4 +285,4 @@ www.mediationconsommateur.be).
 ## 14. Contact
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgium
-support@barracudapps.com
+contact@barracudapps.com

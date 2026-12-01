@@ -8,7 +8,7 @@ applies to everyone who uses EAST: **Adventurers** (players) and **Sphinxes**
 (verified adult creators who publish enigmas).
 
 We have tried to keep it short and concrete. If anything is unclear, write to
-us at **privacy@barracudapps.com**.
+us at **contact@barracudapps.com**.
 
 ## 1. Who is responsible for your data
 
@@ -17,7 +17,7 @@ The data controller is:
 **Barracud'Apps SRL**
 Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgium
 Company / VAT number: BE0713756187
-Privacy contact: privacy@barracudapps.com — Support: support@barracudapps.com
+Contact (privacy and support): contact@barracudapps.com
 
 Barracud'Apps SRL has not appointed a Data Protection Officer because it is
 not required to; the privacy contact above handles every request.
@@ -37,7 +37,7 @@ not required to; the privacy contact above handles every request.
 | Payouts and tax | Account holder name and IBAN of your bank account, whether they have been checked, balance and earnings, payout requests and transfers made; and, if the EU DAC7 rules apply, the data we must report (name, address, date of birth, tax identification number, bank account identifier, revenue and fees per quarter), which we ask you for | You, generated | Sphinxes who receive payouts |
 | Purchases | Product bought, price, currency, country of your store account, date, store transaction reference and the purchase receipt or token issued by the store, verification and refund status. Card details are handled by Apple or Google and never reach us. | Stores, your device | Buyers (Android, iOS, macOS) |
 | Revenue ledger | Accounting entries for each revenue event (publication fee, ad view, pass, hint pack, payout, refund), computed once a month and linked to an enigma and to user IDs | Generated | Everyone who generates revenue |
-| Advertising | Advertising identifier (if allowed by your device and your choices), IP address, device and app information, ad interactions, your consent choices | Google AdMob | Android and iOS users who watch ads |
+| Advertising | Advertising identifier (used for personalised ads only if you accepted them and your device allows it), Unity installation identifier, IP address, device and app information, ad interactions (display, full view, clicks), your consent choice, your technical user ID (to confirm the reward for a video watched to the end) | Unity Ads (Unity Technologies), your device | Android and iOS users who watch ads |
 | Technical and security | IP address, device model and OS, app version, technical logs kept by our hosting provider | Your device, Google | Everyone |
 
 We do **not** sell your personal data, we do not build a history of your
@@ -82,7 +82,7 @@ if needed, back) and a selfie.
   but we treat them as sensitive: they are never shared, never used for
   anything else, and encrypted in transit and at rest.
 * If your application is refused, you will be told why and you can send a new
-  one or contest the decision by writing to support@barracudapps.com.
+  one or contest the decision by writing to contact@barracudapps.com.
 
 ### 2.3 Rewards
 
@@ -103,7 +103,7 @@ uses these details as an independent controller, solely to deliver the reward.
 | Sell passes, hint packs, subscriptions and publication fees | Purchases | Performance of the contract (Art. 6(1)(b)) |
 | Compute and pay the Sphinx share by bank transfer, after checking that the bank account belongs to the verified Sphinx | Ledger, payouts, identity verification outcome | Performance of the contract (Art. 6(1)(b)); legal obligation to prevent fraud (Art. 6(1)(c)) |
 | Keep accounting records, report to tax authorities (DAC7) | Ledger, purchases, payouts and tax data | Legal obligation (Art. 6(1)(c)) |
-| Show rewarded ads | Advertising, technical | Performance of the contract for the ad you choose to watch; **consent** for personalised ads and for storing or reading information on your device where required (Art. 6(1)(a), ePrivacy rules) |
+| Show rewarded ads | Advertising, technical | Performance of the contract for the ad you choose to watch; **consent** for personalised ads and for storing or reading information on your device where required (Art. 6(1)(a), ePrivacy rules). For non-personalised ads, Unity relies on its own legitimate interests (see section 4) |
 | Check purchases against the Google Play and App Store reports before crediting any Sphinx share | Purchases, ledger | Legitimate interest in preventing fraud (Art. 6(1)(f)) |
 | Secure the service, prevent cheating and abuse (security rules, rate limits) | Technical, gameplay | Legitimate interest (Art. 6(1)(f)) |
 | Deliver a reward to the winner | Contact details you provide | Performance of the contract (Art. 6(1)(b)) |
@@ -115,23 +115,40 @@ Where we rely on legitimate interest, you may object (see section 7).
 ## 4. Advertising and consent
 
 EAST shows **rewarded ads only when you choose** to watch one (to unlock an
-enigma or a hint for free). Ads are provided by Google AdMob (Android and iOS
-only; there are no ads on desktop).
+enigma or a hint for free). Ads are provided by **Unity Ads**, a service of
+Unity Technologies (Android and iOS only; there are no ads on desktop).
 
-* In the European Economic Area, the United Kingdom and Switzerland, EAST uses
-  Google's **User Messaging Platform (UMP)**, a consent tool registered with
-  the IAB Transparency & Consent Framework, before any ad is loaded. You can
-  accept, refuse or choose per purpose and per vendor, and change your mind at
-  any time from **Settings → Privacy → Ad choices**.
-* If you refuse, Google may still show **non-personalised ads**, which use
-  limited data (e.g. approximate location derived from IP, the context of the
-  app) and may still require local storage for frequency capping and fraud
-  prevention, as described by Google.
-* On iOS, EAST does not ask for App Tracking Transparency permission unless
-  it is required; without it, the advertising identifier is not shared.
+* **Our own consent question.** Before your first rewarded video, EAST asks
+  whether you accept **personalised ads**, that is, ads chosen according to
+  your interests using your device's advertising identifier. You can answer
+  *Accept* or *Refuse*. EAST does not use the IAB Transparency & Consent
+  Framework or any third-party consent tool.
+* **Where your choice is kept.** Your answer is stored **only on your device**
+  and passed to the Unity Ads SDK as your GDPR consent signal. Until you have
+  answered, EAST tells Unity that you have **not** consented, so only
+  non-personalised ads can be shown. EAST also tells Unity that its users have
+  passed an age check (the app is reserved to adults, see section 8).
+* **If you refuse**, you still get rewarded videos, but they are not
+  personalised. Unity may still process limited data (your IP address, for
+  example to adapt the ad to your region, a Unity installation identifier,
+  device and app information, and the technical user ID that EAST sends to
+  confirm the reward) to show contextual ads, limit how often the same ad is
+  shown, prevent fraud and measure ad delivery, as described in Unity's
+  privacy policy. Unity carries out this processing under its own
+  responsibility.
+* **You can change your choice at any time** in **Profile → Ad privacy
+  choices**. The new choice applies to the next ads; withdrawing your consent
+  does not affect the lawfulness of processing carried out before.
+* **In each Unity ad**, you can also tap the **Data Privacy** icon to see the
+  data Unity holds about your device for this app and make your choices
+  directly with Unity. For any other request to Unity (access, erasure,
+  objection), write to **DPO@unity3d.com** (EU contact: Unity Technologies
+  ApS, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark).
+* On iOS, EAST does not ask for App Tracking Transparency permission, so your
+  iPhone's or iPad's advertising identifier is not made available to Unity.
 
-Google's use of data: [How Google uses information from sites or apps that use
-its services](https://policies.google.com/technologies/partner-sites).
+Unity's use of data:
+[Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
 ## 5. Who receives your data
 
@@ -141,7 +158,7 @@ instructions under a data processing agreement.
 | Recipient | Role | What for | Location and transfer safeguard |
 |---|---|---|---|
 | Google Ireland Ltd / Google LLC — Firebase (Authentication, Cloud Firestore, Cloud Storage) | Processor | Hosting, database, authentication, file storage (including identity document photos until the review) | Database in region **europe-west1 (Belgium)**, files in Cloud Storage in **Europe (europe-west)**. Possible access from the US: EU–US Data Privacy Framework (Google LLC is certified) and Standard Contractual Clauses |
-| Google — AdMob | Independent controller for personalised ads under Google's terms; processor for some operations | Rewarded ads, consent management (UMP) | EU and US: Data Privacy Framework and Standard Contractual Clauses |
+| Unity Technologies SF (United States), whose EU contact is Unity Technologies ApS (Copenhagen, Denmark) — Unity Ads | Independent controller | Serving and measuring rewarded ads (personalised only with your consent), preventing ad fraud, confirming that a video was watched to the end | United States: Standard Contractual Clauses adopted by the European Commission (as stated in Unity's privacy policy) |
 | Apple Distribution International Ltd, Google Commerce Ltd | Independent controllers | In-app purchases and subscriptions as merchant of record | Their own privacy policies |
 | Our bank — [bank to confirm] | Independent controller for its own banking obligations | Executing payouts to Sphinxes by SEPA transfer (receives the account holder name, IBAN, amount and reference) | EU (SEPA) |
 | Map tile provider (configured in the app) | Processor / recipient of technical data | Displaying the map (receives your IP address and the map area requested) | Named in the in-app "About" screen; to be listed here before launch |
@@ -172,7 +189,7 @@ visible to other users.
 | Support messages and reports | 3 years after the last exchange |
 | Winner's contact details for a reward (shared with the enigma's Sphinx) | Until 12 months after the reward is marked as received or sent |
 | Server and security logs | 30 days (up to 1 year for security incidents) |
-| Ad consent choices | Stored on your device until you change them or reinstall the app |
+| Ad consent choice | Stored only on your device (and passed to the Unity Ads SDK) until you change it or uninstall the app. Data held by Unity: see Unity's privacy policy |
 
 ## 7. Your rights
 
@@ -189,7 +206,7 @@ Under the GDPR you have the right to:
   not take such decisions: Sphinx applications are reviewed by a person, see
   section 2.2).
 
-Send your request to **privacy@barracudapps.com** from the email address
+Send your request to **contact@barracudapps.com** from the email address
 linked to your account. We answer within one month (extendable by two months
 for complex requests). We may ask for information to confirm your identity.
 
@@ -198,7 +215,7 @@ for complex requests). We may ask for information to confirm your identity.
 You can delete your account at any time:
 
 * **in the app**: *Profile → Settings → Delete my account*; or
-* **by email**: write to privacy@barracudapps.com from the email address of
+* **by email**: write to contact@barracudapps.com from the email address of
   your account with the subject "Delete my account".
 
 Deletion removes your profile, progress, content drafts and sign-in data. We
@@ -229,7 +246,7 @@ appreciate the chance to address your concerns first.
 * **Sphinxes are adults** whose identity is checked by our team from an
   identity document.
 * If you believe a minor has given us personal data, contact us at
-  privacy@barracudapps.com and we will delete it.
+  contact@barracudapps.com and we will delete it.
 
 ## 9. Security
 
@@ -253,4 +270,4 @@ apply. The date at the top always shows the latest version.
 ## 11. Contact
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgium
-privacy@barracudapps.com
+contact@barracudapps.com

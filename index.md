@@ -1,7 +1,7 @@
 # EAST — legal documents
 
 EAST (be.barracudapps.east) is published by Barracud'Apps SRL, Belgium.
-Contact: privacy@barracudapps.com · support@barracudapps.com
+Contact: contact@barracudapps.com
 
 | | Privacy policy | Terms of use | Delete your account |
 |---|---|---|---|

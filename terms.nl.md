@@ -10,7 +10,7 @@ gebruiken, aanvaardt u ze. Lees ook ons [privacybeleid](privacy-policy.nl.md).
 
 EAST wordt uitgegeven door **Barracud'Apps SRL**, Place de l'Université
 16/404, 1348 Louvain-la-Neuve, België, ondernemings- en btw-nummer
-BE0713756187 ("wij", "ons"). Contact: support@barracudapps.com.
+BE0713756187 ("wij", "ons"). Contact: contact@barracudapps.com.
 
 ## 2. Wat EAST is
 
@@ -47,7 +47,7 @@ geverifieerde identiteit, alsook de wettelijk vereiste informatie.
 
 3.3. U moet juiste informatie verstrekken, uw wachtwoord geheimhouden en
 slechts één account hebben. U bent verantwoordelijk voor de activiteit op uw
-account. Meld ons onmiddellijk op support@barracudapps.com als u misbruik
+account. Meld ons onmiddellijk op contact@barracudapps.com als u misbruik
 vermoedt.
 
 3.4. U kunt als gast spelen zonder account; uw voortgang is dan gekoppeld aan
@@ -182,7 +182,7 @@ advertentienetwerk. Publicatievergoedingen worden niet gedeeld.
 7.2. De aandelen worden eenmaal per maand berekend. Inkomsten worden pas
 toegekend zodra we ze werkelijk hebben ontvangen en, voor aankopen, getoetst
 aan de rapporten van Google Play en de App Store (voor advertenties na het
-maandrapport van Google). Aankopen die niet kunnen worden gecontroleerd, of
+maandrapport van Unity). Aankopen die niet kunnen worden gecontroleerd, of
 die worden terugbetaald of frauduleus zijn, leveren geen aandeel op. Elk
 bedrag wordt **30
 dagen** vastgehouden; daarna wordt 90 % beschikbaar en wordt 10 % gedurende
@@ -248,14 +248,14 @@ voorwaarden of de wet schendt weigeren, aanpassen (enkel voor de opmaak, met
 uw akkoord voor de inhoud), opschorten of verwijderen.
 
 9.2. Iedereen kan inhoud of een gevaarlijke locatie melden met de knop
-"Melden" of via support@barracudapps.com. We behandelen meldingen
+"Melden" of via contact@barracudapps.com. We behandelen meldingen
 zorgvuldig en, zoals de Europese digitaledienstenverordening vereist,
 informeren we de betrokkene over onze beslissing en de redenen ervan en
 bieden we een interne klachtenprocedure aan (antwoord op het bericht met de
 beslissing binnen 6 maanden).
 
 9.3. Ons centraal contactpunt voor autoriteiten en gebruikers onder de
-digitaledienstenverordening is support@barracudapps.com (talen: Frans,
+digitaledienstenverordening is contact@barracudapps.com (talen: Frans,
 Engels, Nederlands).
 
 ## 10. Opschorting en beëindiging
@@ -303,10 +303,10 @@ het land waar u woont en kunt u ook een vordering instellen bij de
 rechtbanken van dat land.
 
 Neem vóór een gerechtelijke procedure eerst contact op met
-support@barracudapps.com. Consumenten die in België wonen, kunnen zich ook
+contact@barracudapps.com. Consumenten die in België wonen, kunnen zich ook
 wenden tot de Consumentenombudsdienst (www.consumentenombudsdienst.be).
 
 ## 14. Contact
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, België
-support@barracudapps.com
+contact@barracudapps.com

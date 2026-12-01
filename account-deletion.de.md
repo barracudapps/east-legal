@@ -11,7 +11,7 @@ Dein Konto wird sofort gelöscht. Du musst uns nicht kontaktieren.
 
 ## Ohne die App
 
-Schreibe an **privacy@barracudapps.com** von der E-Mail-Adresse deines
+Schreibe an **contact@barracudapps.com** von der E-Mail-Adresse deines
 Kontos, Betreff „Mein EAST-Konto löschen“. Wir löschen es innerhalb von 30
 Tagen und bestätigen per E-Mail.
 

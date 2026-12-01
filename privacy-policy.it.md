@@ -8,7 +8,7 @@ collegati. Si applica a chiunque utilizzi EAST: gli **Avventurieri**
 (giocatori) e le **Sfingi** (creatori adulti verificati che pubblicano enigmi).
 
 Abbiamo cercato di essere brevi e concreti. Se qualcosa non è chiaro, scrivici
-a **privacy@barracudapps.com**.
+a **contact@barracudapps.com**.
 
 ## 1. Chi è responsabile dei tuoi dati
 
@@ -17,7 +17,7 @@ Il titolare del trattamento è:
 **Barracud'Apps SRL**
 Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgio
 Numero di impresa / partita IVA: BE0713756187
-Contatto privacy: privacy@barracudapps.com — Assistenza: support@barracudapps.com
+Contatto (privacy e assistenza): contact@barracudapps.com
 
 Barracud'Apps SRL non ha nominato un Responsabile della protezione dei dati
 (DPO) poiché non è obbligata a farlo; il contatto privacy sopra indicato
@@ -38,7 +38,7 @@ gestisce tutte le richieste.
 | Pagamenti e dati fiscali | Nome dell'intestatario e IBAN del tuo conto bancario, esito del relativo controllo, saldo e guadagni, richieste di pagamento e bonifici effettuati; e, se si applica la normativa UE DAC7, i dati che dobbiamo comunicare (nome, indirizzo, data di nascita, codice di identificazione fiscale, identificativo del conto bancario, ricavi e commissioni per trimestre), che ti chiediamo di fornire | Tu, generati | Sfingi che ricevono pagamenti |
 | Acquisti | Prodotto acquistato, prezzo, valuta, paese del tuo account dello store, data, riferimento della transazione store e ricevuta o token di acquisto emesso dallo store, stato della verifica e del rimborso. I dati delle carte sono gestiti da Apple o Google e non ci raggiungono mai. | Store, il tuo dispositivo | Acquirenti (Android, iOS, macOS) |
 | Registro dei ricavi | Scritture contabili per ogni evento di ricavo (tassa di pubblicazione, visualizzazione pubblicitaria, pass, pacchetto di indizi, pagamento, rimborso), calcolate una volta al mese e collegate a un enigma e a identificativi utente | Generati | Chiunque generi ricavi |
-| Pubblicità | Identificativo pubblicitario (se consentito dal dispositivo e dalle tue scelte), indirizzo IP, informazioni sul dispositivo e sull'app, interazioni con gli annunci, le tue scelte di consenso | Google AdMob | Utenti Android e iOS che guardano annunci |
+| Pubblicità | Identificativo pubblicitario (usato per gli annunci personalizzati solo se li hai accettati e se il dispositivo lo consente), identificativo di installazione di Unity, indirizzo IP, informazioni sul dispositivo e sull'app, interazioni con gli annunci (visualizzazione, visione completa, clic), la tua scelta di consenso, il tuo ID utente tecnico (per confermare la ricompensa di un video guardato fino alla fine) | Unity Ads (Unity Technologies), il tuo dispositivo | Utenti Android e iOS che guardano annunci |
 | Dati tecnici e di sicurezza | Indirizzo IP, modello e sistema operativo del dispositivo, versione dell'app, log tecnici conservati dal nostro fornitore di hosting | Il tuo dispositivo, Google | Tutti |
 
 **Non** vendiamo i tuoi dati personali, non ricostruiamo lo storico dei tuoi
@@ -91,7 +91,7 @@ documento d'identità (fronte e, se necessario, retro) e un selfie.
   transito e a riposo.
 * Se la tua richiesta viene respinta, ti verrà comunicato il motivo e potrai
   presentarne una nuova o contestare la decisione scrivendo a
-  support@barracudapps.com.
+  contact@barracudapps.com.
 
 ### 2.3 Premi
 
@@ -113,7 +113,7 @@ consegnare il premio.
 | Vendere pass, pacchetti di indizi, abbonamenti e tasse di pubblicazione | Acquisti | Esecuzione del contratto (art. 6, par. 1, lett. b) |
 | Calcolare e versare la quota della Sfinge tramite bonifico bancario, dopo aver verificato che il conto bancario appartenga alla Sfinge verificata | Registro, pagamenti, esito della verifica d'identità | Esecuzione del contratto (art. 6, par. 1, lett. b); obbligo di legge di prevenire le frodi (art. 6, par. 1, lett. c) |
 | Tenere la contabilità, effettuare le comunicazioni all'amministrazione fiscale (DAC7) | Registro, acquisti, pagamenti e dati fiscali | Obbligo di legge (art. 6, par. 1, lett. c) |
-| Mostrare annunci con ricompensa | Pubblicità, dati tecnici | Esecuzione del contratto per l'annuncio che scegli di guardare; **consenso** per gli annunci personalizzati e per l'archiviazione o la lettura di informazioni sul dispositivo ove richiesto (art. 6, par. 1, lett. a, normativa ePrivacy) |
+| Mostrare annunci con ricompensa | Pubblicità, dati tecnici | Esecuzione del contratto per l'annuncio che scegli di guardare; **consenso** per gli annunci personalizzati e per l'archiviazione o la lettura di informazioni sul dispositivo ove richiesto (art. 6, par. 1, lett. a, normativa ePrivacy). Per gli annunci non personalizzati, Unity si basa sui propri legittimi interessi (vedi sezione 4) |
 | Confrontare gli acquisti con i rendiconti di Google Play e dell'App Store prima di accreditare qualsiasi quota alla Sfinge | Acquisti, registro | Legittimo interesse alla prevenzione delle frodi (art. 6, par. 1, lett. f) |
 | Proteggere il servizio, prevenire imbrogli e abusi (regole di sicurezza, limiti di frequenza) | Dati tecnici, gioco | Legittimo interesse (art. 6, par. 1, lett. f) |
 | Consegnare un premio al vincitore | Dati di contatto da te forniti | Esecuzione del contratto (art. 6, par. 1, lett. b) |
@@ -124,25 +124,49 @@ Quando ci basiamo sul legittimo interesse, puoi opporti (vedi sezione 7).
 
 ## 4. Pubblicità e consenso
 
-EAST mostra **annunci con ricompensa solo quando scegli** di guardarne uno (per
-sbloccare gratuitamente un enigma o un indizio). Gli annunci sono forniti da
-Google AdMob (solo su Android e iOS; nessuna pubblicità su desktop).
+EAST mostra **annunci con ricompensa solo quando scegli** di guardarne uno
+(per sbloccare gratuitamente un enigma o un indizio). Gli annunci sono forniti
+da **Unity Ads**, un servizio di Unity Technologies (solo su Android e iOS;
+nessuna pubblicità su desktop).
 
-* Nello Spazio economico europeo, nel Regno Unito e in Svizzera, EAST utilizza
-  la **User Messaging Platform (UMP)** di Google, uno strumento di consenso
-  registrato presso l'IAB Transparency & Consent Framework, prima di caricare
-  qualsiasi annuncio. Puoi accettare, rifiutare o scegliere per finalità e per
-  fornitore, e cambiare idea in qualsiasi momento da
-  **Impostazioni → Privacy → Scelte pubblicitarie**.
-* Se rifiuti, Google può comunque mostrare **annunci non personalizzati**, che
-  utilizzano dati limitati (ad es. la posizione approssimativa ricavata
-  dall'IP, il contesto dell'app) e possono comunque richiedere l'archiviazione
-  locale per limitare la frequenza e prevenire le frodi, come descritto da Google.
-* Su iOS, EAST non chiede il permesso App Tracking Transparency se non quando è
-  necessario; senza di esso, l'identificativo pubblicitario non viene condiviso.
+* **La nostra richiesta di consenso.** Prima del tuo primo video con
+  ricompensa, EAST ti chiede se accetti gli **annunci personalizzati**, cioè
+  annunci scelti in base ai tuoi interessi tramite l'identificativo
+  pubblicitario del dispositivo. Puoi rispondere *Accetta* o *Rifiuta*. EAST
+  non utilizza l'IAB Transparency & Consent Framework né altri strumenti di
+  consenso di terze parti.
+* **Dove viene conservata la tua scelta.** La tua risposta è memorizzata
+  **solo sul tuo dispositivo** e trasmessa all'SDK Unity Ads come segnale di
+  consenso ai sensi del GDPR. Finché non hai risposto, EAST comunica a Unity
+  che **non** hai prestato il consenso: possono quindi essere mostrati solo
+  annunci non personalizzati. EAST comunica inoltre a Unity che i suoi utenti
+  hanno superato una verifica dell'età (l'app è riservata agli adulti, vedi
+  sezione 8).
+* **Se rifiuti**, continui a ricevere video con ricompensa, ma non
+  personalizzati. Unity può comunque trattare dati limitati (il tuo indirizzo
+  IP, ad esempio per adattare l'annuncio alla tua regione, un identificativo
+  di installazione di Unity, informazioni sul dispositivo e sull'app e l'ID
+  utente tecnico che EAST trasmette per confermare la ricompensa) per mostrare
+  annunci contestuali, limitare la frequenza con cui compare lo stesso
+  annuncio, prevenire le frodi e misurare l'erogazione degli annunci, come
+  descritto nell'informativa sulla privacy di Unity. Unity effettua questi
+  trattamenti sotto la propria responsabilità.
+* **Puoi cambiare la tua scelta in qualsiasi momento** da **Profilo → Scelte
+  sulla privacy degli annunci**. La nuova scelta si applica agli annunci
+  successivi; la revoca del consenso non pregiudica la liceità del trattamento
+  effettuato in precedenza.
+* **In ogni annuncio Unity** puoi anche toccare l'icona **Data Privacy** per
+  vedere i dati che Unity conserva sul tuo dispositivo per questa app ed
+  esercitare le tue scelte direttamente presso Unity. Per qualsiasi altra
+  richiesta a Unity (accesso, cancellazione, opposizione), scrivi a
+  **DPO@unity3d.com** (punto di contatto nell'UE: Unity Technologies ApS,
+  Niels Hemmingsens Gade 24, 1153 Copenaghen, Danimarca).
+* Su iOS, EAST non chiede il permesso App Tracking Transparency;
+  l'identificativo pubblicitario del tuo iPhone o iPad non viene quindi messo
+  a disposizione di Unity.
 
-Uso dei dati da parte di Google: [Come Google utilizza le informazioni dei siti
-o delle app che utilizzano i suoi servizi](https://policies.google.com/technologies/partner-sites).
+Uso dei dati da parte di Unity:
+[informativa sulla privacy di Unity per giocatori e utenti di app](https://unity.com/legal/game-player-and-app-user-privacy-policy) (in inglese).
 
 ## 5. Chi riceve i tuoi dati
 
@@ -153,7 +177,7 @@ trattamento dei dati.
 | Destinatario | Ruolo | Finalità | Ubicazione e garanzie per il trasferimento |
 |---|---|---|---|
 | Google Ireland Ltd / Google LLC — Firebase (Authentication, Cloud Firestore, Cloud Storage) | Responsabile del trattamento | Hosting, database, autenticazione, archiviazione dei file (comprese le foto dei documenti d'identità fino all'esame) | Database nella regione **europe-west1 (Belgio)**, file in Cloud Storage in **Europa (europe-west)**. Possibile accesso dagli Stati Uniti: EU–US Data Privacy Framework (Google LLC è certificata) e clausole contrattuali tipo |
-| Google — AdMob | Titolare autonomo per gli annunci personalizzati ai sensi dei termini di Google; responsabile per alcune operazioni | Annunci con ricompensa, gestione del consenso (UMP) | UE e Stati Uniti: Data Privacy Framework e clausole contrattuali tipo |
+| Unity Technologies SF (Stati Uniti), con Unity Technologies ApS (Copenaghen, Danimarca) come punto di contatto nell'UE — Unity Ads | Titolare autonomo | Erogazione e misurazione degli annunci con ricompensa (personalizzati solo con il tuo consenso), prevenzione delle frodi pubblicitarie, conferma che un video è stato guardato fino alla fine | Stati Uniti: clausole contrattuali tipo adottate dalla Commissione europea (secondo l'informativa sulla privacy di Unity) |
 | Apple Distribution International Ltd, Google Commerce Ltd | Titolari autonomi | Acquisti in-app e abbonamenti in qualità di venditore (merchant of record) | Le rispettive informative sulla privacy |
 | La nostra banca — [banca da confermare] | Titolare autonomo per i propri obblighi bancari | Esecuzione dei pagamenti alle Sfingi tramite bonifico SEPA (riceve nome dell'intestatario, IBAN, importo e causale) | UE (SEPA) |
 | Fornitore delle tessere cartografiche (configurato nell'app) | Responsabile / destinatario di dati tecnici | Visualizzazione della mappa (riceve il tuo indirizzo IP e la zona della mappa richiesta) | Indicato nella schermata "Informazioni" dell'app; da elencare qui prima del lancio |
@@ -184,7 +208,7 @@ vincitore di un enigma sono visibili agli altri utenti.
 | Messaggi all'assistenza e segnalazioni | 3 anni dall'ultimo scambio |
 | Dati di contatto del vincitore per un premio (condivisi con la Sfinge dell'enigma) | Fino a 12 mesi dopo che il premio è segnato come ricevuto o spedito |
 | Log del server e di sicurezza | 30 giorni (fino a 1 anno in caso di incidenti di sicurezza) |
-| Scelte di consenso pubblicitario | Memorizzate sul tuo dispositivo finché non le modifichi o reinstalli l'app |
+| Scelta di consenso pubblicitario | Memorizzata solo sul tuo dispositivo (e trasmessa all'SDK Unity Ads) finché non la modifichi o disinstalli l'app. Dati conservati da Unity: vedi l'informativa sulla privacy di Unity |
 
 ## 7. I tuoi diritti
 
@@ -203,7 +227,7 @@ Ai sensi del GDPR hai il diritto di:
   automatizzato (non adottiamo decisioni di questo tipo: le richieste per
   diventare Sfinge sono esaminate da una persona, vedi sezione 2.2).
 
-Invia la tua richiesta a **privacy@barracudapps.com** dall'indirizzo email
+Invia la tua richiesta a **contact@barracudapps.com** dall'indirizzo email
 associato al tuo account. Rispondiamo entro un mese (prorogabile di due mesi
 per le richieste complesse). Potremmo chiederti informazioni per confermare la
 tua identità.
@@ -213,7 +237,7 @@ tua identità.
 Puoi eliminare il tuo account in qualsiasi momento:
 
 * **nell'app**: *Profilo → Impostazioni → Elimina il mio account*; oppure
-* **via email**: scrivi a privacy@barracudapps.com dall'indirizzo email del tuo
+* **via email**: scrivi a contact@barracudapps.com dall'indirizzo email del tuo
   account con oggetto "Elimina il mio account".
 
 L'eliminazione rimuove il tuo profilo, i tuoi progressi, le bozze dei tuoi
@@ -247,7 +271,7 @@ prima la possibilità di rispondere alle tue preoccupazioni.
 * **Le Sfingi sono adulti** la cui identità è verificata dal nostro team sulla
   base di un documento d'identità.
 * Se ritieni che un minore ci abbia fornito dati personali, contattaci
-  all'indirizzo privacy@barracudapps.com e li cancelleremo.
+  all'indirizzo contact@barracudapps.com e li cancelleremo.
 
 ## 9. Sicurezza
 
@@ -273,4 +297,4 @@ sempre l'ultima versione.
 ## 11. Contatti
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgio
-privacy@barracudapps.com
+contact@barracudapps.com

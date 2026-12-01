@@ -11,7 +11,7 @@ oder der Nutzung von EAST akzeptieren Sie sie. Bitte lesen Sie auch unsere
 
 EAST wird herausgegeben von **Barracud'Apps SRL**, Place de l'Université
 16/404, 1348 Louvain-la-Neuve, Belgien, Unternehmens- und USt-IdNr.
-BE0713756187 („wir“, „uns“). Kontakt: support@barracudapps.com.
+BE0713756187 („wir“, „uns“). Kontakt: contact@barracudapps.com.
 
 ## 2. Was EAST ist
 
@@ -50,7 +50,7 @@ Angaben machen.
 3.3. Sie müssen zutreffende Angaben machen, Ihr Passwort geheim halten und
 dürfen nur ein Konto besitzen. Sie sind für die Aktivitäten in Ihrem Konto
 verantwortlich. Informieren Sie uns unverzüglich unter
-support@barracudapps.com, wenn Sie einen Missbrauch vermuten.
+contact@barracudapps.com, wenn Sie einen Missbrauch vermuten.
 
 3.4. Sie können als Gast ohne Konto spielen; Ihr Fortschritt ist dann an Ihr
 Gerät gebunden und kann verloren gehen. Ein Gast kann erst dann eine Belohnung
@@ -192,7 +192,7 @@ Werbenetzwerks. Veröffentlichungsgebühren werden nicht geteilt.
 7.2. Die Anteile werden einmal im Monat berechnet. Einnahmen werden erst
 gutgeschrieben, wenn wir sie tatsächlich erhalten und, bei Käufen, mit den
 Berichten von Google Play und dem App Store abgeglichen haben (bei Werbung
-nach dem Monatsbericht von Google). Käufe, die nicht abgeglichen werden
+nach dem Monatsbericht von Unity). Käufe, die nicht abgeglichen werden
 können oder die erstattet oder betrügerisch sind, begründen keinen Anteil.
 Jeder Betrag wird **30 Tage** zurückgehalten; danach werden 90 % verfügbar, und 10 % werden **90
 Tage** lang als Reserve einbehalten, um Erstattungen und Rückbuchungen zu
@@ -259,14 +259,14 @@ Formatierung; inhaltliche Änderungen nur mit Ihrem Einverständnis),
 vorübergehend sperren oder entfernen.
 
 9.2. Jede Person kann Inhalte oder einen gefährlichen Ort über die
-Schaltfläche „Melden“ oder unter support@barracudapps.com melden. Wir
+Schaltfläche „Melden“ oder unter contact@barracudapps.com melden. Wir
 bearbeiten Meldungen sorgfältig und informieren, wie es das EU-Gesetz über
 digitale Dienste verlangt, die betroffene Person über unsere Entscheidung und
 deren Gründe und bieten ein internes Beschwerdeverfahren an (Antwort auf die
 Entscheidungsnachricht innerhalb von 6 Monaten).
 
 9.3. Unsere zentrale Kontaktstelle für Behörden und Nutzer nach dem Gesetz
-über digitale Dienste ist support@barracudapps.com (Sprachen: Französisch,
+über digitale Dienste ist contact@barracudapps.com (Sprachen: Französisch,
 Englisch, Niederländisch).
 
 ## 10. Sperrung und Beendigung
@@ -315,7 +315,7 @@ dem Sie wohnen, und können Klage auch vor den Gerichten dieses Landes
 erheben.
 
 Bitte wenden Sie sich vor einem Gerichtsverfahren an
-support@barracudapps.com. In Belgien wohnhafte Verbraucher können sich auch
+contact@barracudapps.com. In Belgien wohnhafte Verbraucher können sich auch
 an den belgischen Verbraucherschlichtungsdienst wenden (Service de Médiation
 pour le Consommateur / Consumentenombudsdienst,
 www.mediationconsommateur.be).
@@ -323,4 +323,4 @@ www.mediationconsommateur.be).
 ## 14. Kontakt
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgien
-support@barracudapps.com
+contact@barracudapps.com

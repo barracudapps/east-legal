@@ -11,7 +11,7 @@ usted las acepta. Le rogamos que lea también nuestra
 
 EAST es una aplicación publicada por **Barracud'Apps SRL**, Place de
 l'Université 16/404, 1348 Louvain-la-Neuve, Bélgica, número de empresa y de
-IVA BE0713756187 ("nosotros"). Contacto: support@barracudapps.com.
+IVA BE0713756187 ("nosotros"). Contacto: contact@barracudapps.com.
 
 ## 2. Qué es EAST
 
@@ -47,7 +47,7 @@ como la información exigida por la ley.
 
 3.3. Debe facilitar información exacta, mantener la confidencialidad de su
 contraseña y tener una sola cuenta. Usted es responsable de la actividad
-realizada con su cuenta. Avísenos de inmediato en support@barracudapps.com si
+realizada con su cuenta. Avísenos de inmediato en contact@barracudapps.com si
 sospecha un uso indebido.
 
 3.4. Puede jugar como invitado sin cuenta; en ese caso, su progreso queda
@@ -177,7 +177,7 @@ después del IVA y de las comisiones de la tienda o de la red publicitaria. Las 
 7.2. Las partes se calculan una vez al mes. Los ingresos solo se abonan una
 vez que los hemos cobrado efectivamente y, en el caso de las compras, una vez
 cotejadas con los informes de Google Play y del App Store (para la publicidad,
-tras el informe mensual de Google). Las compras que no puedan cotejarse, o que
+tras el informe mensual de Unity). Las compras que no puedan cotejarse, o que
 sean reembolsadas o fraudulentas, no generan ninguna parte. Cada importe se
 retiene durante **30 días**; después, el 90 % pasa a estar disponible y el
 10 % se mantiene como reserva durante **90 días** para cubrir reembolsos y
@@ -242,14 +242,14 @@ modificar (solo en la forma; en el fondo, con su conformidad), suspender o
 retirar cualquier contenido que incumpla estas condiciones o la ley.
 
 9.2. Cualquier persona puede denunciar un contenido o un lugar peligroso con
-el botón "Denunciar" o en support@barracudapps.com. Tramitamos las denuncias
+el botón "Denunciar" o en contact@barracudapps.com. Tramitamos las denuncias
 con diligencia y, conforme al Reglamento de Servicios Digitales de la UE,
 informamos a la persona afectada de nuestra decisión y de sus motivos, y
 ofrecemos un procedimiento interno de reclamación (respondiendo al mensaje de
 la decisión en un plazo de 6 meses).
 
 9.3. Nuestro punto de contacto único para autoridades y usuarios en virtud del
-Reglamento de Servicios Digitales es support@barracudapps.com (idiomas:
+Reglamento de Servicios Digitales es contact@barracudapps.com (idiomas:
 francés, inglés, neerlandés).
 
 ## 10. Suspensión y cierre
@@ -298,7 +298,7 @@ que reside y también puede presentar una demanda ante los tribunales de ese
 país.
 
 Antes de acudir a los tribunales, póngase en contacto con
-support@barracudapps.com. Los consumidores residentes en Bélgica también
+contact@barracudapps.com. Los consumidores residentes en Bélgica también
 pueden dirigirse al Servicio de Mediación para el Consumidor (Service de
 Médiation pour le Consommateur / Consumentenombudsdienst,
 www.mediationconsommateur.be).
@@ -306,4 +306,4 @@ www.mediationconsommateur.be).
 ## 14. Contacto
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, Bélgica
-support@barracudapps.com
+contact@barracudapps.com

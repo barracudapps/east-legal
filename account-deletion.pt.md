@@ -11,7 +11,7 @@ A tua conta é eliminada de imediato. Não precisas de nos contactar.
 
 ## Sem a app
 
-Escreve para **privacy@barracudapps.com** a partir do e-mail da tua conta,
+Escreve para **contact@barracudapps.com** a partir do e-mail da tua conta,
 com o assunto "Eliminar a minha conta EAST". Eliminamo-la no prazo de 30
 dias e confirmamos por e-mail.
 

@@ -11,7 +11,7 @@ Your account is deleted at once. You do not need to contact us.
 
 ## Without the app
 
-Write to **privacy@barracudapps.com** from the email address of your
+Write to **contact@barracudapps.com** from the email address of your
 account, with the subject "Delete my EAST account". We delete it within 30
 days and confirm by email.
 

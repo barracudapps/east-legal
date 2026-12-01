@@ -9,7 +9,7 @@ verbundenen Dienste nutzen. Sie gilt für alle Nutzerinnen und Nutzer von EAST:
 Erstellerinnen und Ersteller, die Rätsel – „Enigmas“ – veröffentlichen).
 
 Wir haben versucht, sie kurz und konkret zu halten. Wenn etwas unklar ist,
-schreiben Sie uns an **privacy@barracudapps.com**.
+schreiben Sie uns an **contact@barracudapps.com**.
 
 ## 1. Wer für Ihre Daten verantwortlich ist
 
@@ -18,7 +18,7 @@ Verantwortlicher im Sinne der DSGVO ist:
 **Barracud'Apps SRL**
 Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgien
 Unternehmens- / USt-IdNr.: BE0713756187
-Datenschutzkontakt: privacy@barracudapps.com — Support: support@barracudapps.com
+Kontakt (Datenschutz und Support): contact@barracudapps.com
 
 Barracud'Apps SRL hat keinen Datenschutzbeauftragten benannt, da hierzu keine
 Pflicht besteht; der oben genannte Datenschutzkontakt bearbeitet alle
@@ -39,7 +39,7 @@ Anfragen.
 | Auszahlungen und Steuern | Name des Kontoinhabers und IBAN Ihres Bankkontos, ob diese geprüft wurden, Guthaben und Einnahmen, Auszahlungsanträge und ausgeführte Überweisungen; sowie, sofern die EU-Vorschriften DAC7 anwendbar sind, die Daten, die wir melden müssen (Name, Anschrift, Geburtsdatum, Steueridentifikationsnummer, Kennung des Bankkontos, Einnahmen und Gebühren pro Quartal), die wir bei Ihnen erfragen | Sie, erzeugt | Sphinxe, die Auszahlungen erhalten |
 | Käufe | Gekauftes Produkt, Preis, Währung, Land Ihres Store-Kontos, Datum, Transaktionsreferenz des Stores sowie der vom Store ausgestellte Kaufbeleg bzw. das Kauf-Token, Prüf- und Erstattungsstatus. Kartendaten werden von Apple oder Google verarbeitet und erreichen uns nie. | Stores, Ihr Gerät | Käufer (Android, iOS, macOS) |
 | Einnahmenjournal | Buchungen für jedes Einnahmeereignis (Veröffentlichungsgebühr, Werbeansicht, Pass, Hinweispaket, Auszahlung, Erstattung), einmal im Monat berechnet und mit einem Enigma und mit Nutzer-IDs verknüpft | Erzeugt | Alle, die Einnahmen erzeugen |
-| Werbung | Werbe-ID (sofern von Ihrem Gerät und Ihren Einstellungen erlaubt), IP-Adresse, Geräte- und App-Informationen, Interaktionen mit Anzeigen, Ihre Einwilligungsentscheidungen | Google AdMob | Android- und iOS-Nutzer, die Werbung ansehen |
+| Werbung | Werbe-ID (für personalisierte Werbung nur verwendet, wenn Sie zugestimmt haben und Ihr Gerät es erlaubt), Installationskennung von Unity, IP-Adresse, Geräte- und App-Informationen, Interaktionen mit Anzeigen (Einblendung, vollständige Wiedergabe, Klicks), Ihre Einwilligungsentscheidung, Ihre technische Nutzer-ID (um die Belohnung für ein vollständig angesehenes Video zu bestätigen) | Unity Ads (Unity Technologies), Ihr Gerät | Android- und iOS-Nutzer, die Werbung ansehen |
 | Technik und Sicherheit | IP-Adresse, Gerätemodell und Betriebssystem, App-Version, von unserem Hosting-Anbieter geführte technische Protokolle | Ihr Gerät, Google | Alle |
 
 Wir **verkaufen** Ihre personenbezogenen Daten **nicht**, wir erstellen kein
@@ -93,7 +93,7 @@ Selfie.
   bei der Übertragung sowie im Ruhezustand verschlüsselt.
 * Wird Ihr Antrag abgelehnt, teilen wir Ihnen den Grund mit; Sie können einen
   neuen Antrag stellen oder die Entscheidung anfechten, indem Sie an
-  support@barracudapps.com schreiben.
+  contact@barracudapps.com schreiben.
 
 ### 2.3 Belohnungen
 
@@ -116,7 +116,7 @@ der Belohnung.
 | Pässe, Hinweispakete, Abonnements und Veröffentlichungsgebühren verkaufen | Käufe | Vertragserfüllung (Art. 6 Abs. 1 lit. b) |
 | Den Anteil der Sphinx berechnen und per Banküberweisung auszahlen, nachdem geprüft wurde, dass das Bankkonto der verifizierten Sphinx gehört | Journal, Auszahlungen, Ergebnis der Identitätsprüfung | Vertragserfüllung (Art. 6 Abs. 1 lit. b); rechtliche Verpflichtung zur Betrugsprävention (Art. 6 Abs. 1 lit. c) |
 | Bücher führen, an die Steuerbehörden melden (DAC7) | Journal, Käufe, Auszahlungs- und Steuerdaten | Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c) |
-| Belohnte Werbung anzeigen | Werbung, Technik | Vertragserfüllung für die Anzeige, die Sie freiwillig ansehen; **Einwilligung** für personalisierte Werbung und, soweit erforderlich, für das Speichern oder Auslesen von Informationen auf Ihrem Gerät (Art. 6 Abs. 1 lit. a, ePrivacy-Vorschriften) |
+| Belohnte Werbung anzeigen | Werbung, Technik | Vertragserfüllung für die Anzeige, die Sie freiwillig ansehen; **Einwilligung** für personalisierte Werbung und, soweit erforderlich, für das Speichern oder Auslesen von Informationen auf Ihrem Gerät (Art. 6 Abs. 1 lit. a, ePrivacy-Vorschriften). Für nicht personalisierte Werbung stützt sich Unity auf seine eigenen berechtigten Interessen (siehe Abschnitt 4) |
 | Käufe mit den Berichten von Google Play und dem App Store abgleichen, bevor ein Anteil einer Sphinx gutgeschrieben wird | Käufe, Journal | Berechtigtes Interesse an Betrugsprävention (Art. 6 Abs. 1 lit. f) |
 | Den Dienst absichern, Schummeln und Missbrauch verhindern (Sicherheitsregeln, Begrenzung der Versuche) | Technik, Spielverlauf | Berechtigtes Interesse (Art. 6 Abs. 1 lit. f) |
 | Dem Gewinner eine Belohnung liefern | Von Ihnen angegebene Kontaktdaten | Vertragserfüllung (Art. 6 Abs. 1 lit. b) |
@@ -130,25 +130,48 @@ widersprechen (siehe Abschnitt 7).
 
 EAST zeigt **belohnte Werbung nur, wenn Sie sich dafür entscheiden**, eine
 Anzeige anzusehen (um ein Enigma oder einen Hinweis kostenlos freizuschalten).
-Die Anzeigen stammen von Google AdMob (nur auf Android und iOS; auf dem
-Desktop gibt es keine Werbung).
+Die Anzeigen stammen von **Unity Ads**, einem Dienst von Unity Technologies
+(nur auf Android und iOS; auf dem Desktop gibt es keine Werbung).
 
-* Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der
-  Schweiz verwendet EAST die **User Messaging Platform (UMP)** von Google,
-  ein beim IAB Transparency & Consent Framework registriertes
-  Einwilligungstool, bevor eine Anzeige geladen wird. Sie können zustimmen,
-  ablehnen oder je Zweck und Anbieter wählen und Ihre Entscheidung jederzeit
-  unter **Einstellungen → Datenschutz → Werbeeinstellungen** ändern.
-* Wenn Sie ablehnen, kann Google weiterhin **nicht personalisierte Werbung**
-  anzeigen, die begrenzte Daten verwendet (z. B. ungefährer Standort aus der
-  IP-Adresse, Kontext der App) und laut Google dennoch eine lokale Speicherung
-  zur Frequenzbegrenzung und Betrugsprävention erfordern kann.
-* Unter iOS fragt EAST keine Berechtigung über App Tracking Transparency an,
-  sofern dies nicht erforderlich ist; ohne diese Berechtigung wird die
-  Werbe-ID nicht weitergegeben.
+* **Unsere eigene Einwilligungsabfrage.** Vor Ihrem ersten belohnten Video
+  fragt EAST, ob Sie **personalisierte Werbung** akzeptieren, also Anzeigen,
+  die anhand der Werbe-ID Ihres Geräts auf Ihre Interessen zugeschnitten
+  werden. Sie können mit *Akzeptieren* oder *Ablehnen* antworten. EAST
+  verwendet weder das IAB Transparency & Consent Framework noch ein anderes
+  Einwilligungstool von Dritten.
+* **Wo Ihre Entscheidung gespeichert wird.** Ihre Antwort wird **nur auf Ihrem
+  Gerät** gespeichert und als Einwilligungssignal im Sinne der DSGVO an das
+  Unity-Ads-SDK übermittelt. Solange Sie nicht geantwortet haben, teilt EAST
+  Unity mit, dass Sie **nicht** eingewilligt haben; es kann dann nur nicht
+  personalisierte Werbung angezeigt werden. EAST teilt Unity außerdem mit,
+  dass seine Nutzer eine Altersprüfung durchlaufen haben (die App ist
+  Erwachsenen vorbehalten, siehe Abschnitt 8).
+* **Wenn Sie ablehnen**, erhalten Sie weiterhin belohnte Videos, nur nicht
+  personalisiert. Unity kann dennoch begrenzte Daten verarbeiten (Ihre
+  IP-Adresse, etwa um die Anzeige an Ihre Region anzupassen, eine
+  Installationskennung von Unity, Geräte- und App-Informationen sowie die
+  technische Nutzer-ID, die EAST zur Bestätigung der Belohnung übermittelt),
+  um kontextbezogene Werbung anzuzeigen, die Häufigkeit derselben Anzeige zu
+  begrenzen, Betrug zu verhindern und die Auslieferung der Werbung zu messen,
+  wie in der Datenschutzerklärung von Unity beschrieben. Unity führt diese
+  Verarbeitung in eigener Verantwortung durch.
+* **Sie können Ihre Entscheidung jederzeit ändern** unter **Profil →
+  Datenschutzoptionen für Werbung**. Die neue Entscheidung gilt für die
+  folgenden Anzeigen; der Widerruf Ihrer Einwilligung berührt nicht die
+  Rechtmäßigkeit der zuvor erfolgten Verarbeitung.
+* **In jeder Unity-Anzeige** können Sie außerdem auf das Symbol **Data
+  Privacy** tippen, um die Daten einzusehen, die Unity für diese App über Ihr
+  Gerät gespeichert hat, und Ihre Entscheidungen direkt gegenüber Unity zu
+  treffen. Für alle anderen Anfragen an Unity (Auskunft, Löschung,
+  Widerspruch) schreiben Sie an **DPO@unity3d.com** (Kontaktstelle in der EU:
+  Unity Technologies ApS, Niels Hemmingsens Gade 24, 1153 Kopenhagen,
+  Dänemark).
+* Unter iOS fragt EAST keine Berechtigung über App Tracking Transparency an;
+  die Werbe-ID Ihres iPhones oder iPads wird Unity daher nicht zur Verfügung
+  gestellt.
 
-Datennutzung durch Google: [Wie Google Daten von Websites oder Apps verwendet,
-die Google-Dienste nutzen](https://policies.google.com/technologies/partner-sites).
+Datennutzung durch Unity:
+[Datenschutzerklärung von Unity für Spieler und App-Nutzer](https://unity.com/legal/game-player-and-app-user-privacy-policy) (auf Englisch).
 
 ## 5. Empfänger Ihrer Daten
 
@@ -158,7 +181,7 @@ nach unseren Weisungen auf Grundlage eines Auftragsverarbeitungsvertrags.
 | Empfänger | Rolle | Zweck | Ort und Garantie bei Drittlandübermittlung |
 |---|---|---|---|
 | Google Ireland Ltd / Google LLC — Firebase (Authentication, Cloud Firestore, Cloud Storage) | Auftragsverarbeiter | Hosting, Datenbank, Authentifizierung, Dateispeicherung (einschließlich der Fotos von Ausweisdokumenten bis zur Prüfung) | Datenbank in der Region **europe-west1 (Belgien)**, Dateien in Cloud Storage in **Europa (europe-west)**. Möglicher Zugriff aus den USA: EU-US Data Privacy Framework (Google LLC ist zertifiziert) und Standardvertragsklauseln |
-| Google — AdMob | Eigenständiger Verantwortlicher für personalisierte Werbung nach den Bedingungen von Google; Auftragsverarbeiter für bestimmte Vorgänge | Belohnte Werbung, Einwilligungsverwaltung (UMP) | EU und USA: Data Privacy Framework und Standardvertragsklauseln |
+| Unity Technologies SF (USA), Kontaktstelle in der EU: Unity Technologies ApS (Kopenhagen, Dänemark) — Unity Ads | Eigenständiger Verantwortlicher | Ausspielung und Messung belohnter Werbung (personalisiert nur mit Ihrer Einwilligung), Verhinderung von Werbebetrug, Bestätigung, dass ein Video vollständig angesehen wurde | USA: von der Europäischen Kommission erlassene Standardvertragsklauseln (laut der Datenschutzerklärung von Unity) |
 | Apple Distribution International Ltd, Google Commerce Ltd | Eigenständige Verantwortliche | In-App-Käufe und Abonnements als Verkäufer (Merchant of Record) | Ihre eigenen Datenschutzerklärungen |
 | Unsere Bank — [Bank noch festzulegen] | Eigenständiger Verantwortlicher für ihre eigenen bankrechtlichen Pflichten | Ausführung der Auszahlungen an Sphinxe per SEPA-Überweisung (erhält Namen des Kontoinhabers, IBAN, Betrag und Verwendungszweck) | EU (SEPA) |
 | Anbieter der Kartenkacheln (in der App konfiguriert) | Auftragsverarbeiter / Empfänger technischer Daten | Anzeige der Karte (erhält Ihre IP-Adresse und den angefragten Kartenausschnitt) | Im Bildschirm „Über“ der App genannt; wird vor dem Start hier aufgeführt |
@@ -189,7 +212,7 @@ Name als Gewinner eines Enigmas sind für andere Nutzer sichtbar.
 | Support-Nachrichten und Meldungen | 3 Jahre nach dem letzten Kontakt |
 | Kontaktdaten des Gewinners für eine Belohnung (an die Sphinx des Rätsels weitergegeben) | Bis 12 Monate, nachdem die Belohnung als erhalten oder verschickt markiert wurde |
 | Server- und Sicherheitsprotokolle | 30 Tage (bis zu 1 Jahr bei Sicherheitsvorfällen) |
-| Werbe-Einwilligungsentscheidungen | Auf Ihrem Gerät gespeichert, bis Sie sie ändern oder die App neu installieren |
+| Werbe-Einwilligungsentscheidung | Nur auf Ihrem Gerät gespeichert (und an das Unity-Ads-SDK übermittelt), bis Sie sie ändern oder die App deinstallieren. Bei Unity gespeicherte Daten: siehe die Datenschutzerklärung von Unity |
 
 ## 7. Ihre Rechte
 
@@ -211,7 +234,7 @@ Nach der DSGVO haben Sie das Recht auf:
   Entscheidungen: Anträge, Sphinx zu werden, werden von einer Person geprüft,
   siehe Abschnitt 2.2).
 
-Senden Sie Ihre Anfrage an **privacy@barracudapps.com** von der mit Ihrem
+Senden Sie Ihre Anfrage an **contact@barracudapps.com** von der mit Ihrem
 Konto verknüpften E-Mail-Adresse. Wir antworten innerhalb eines Monats
 (verlängerbar um zwei Monate bei komplexen Anfragen). Wir können Angaben zur
 Bestätigung Ihrer Identität anfordern.
@@ -222,7 +245,7 @@ Sie können Ihr Konto jederzeit löschen:
 
 * **in der App**: *Profil → Einstellungen → Mein Konto löschen*; oder
 * **per E-Mail**: Schreiben Sie von der E-Mail-Adresse Ihres Kontos an
-  privacy@barracudapps.com mit dem Betreff „Mein Konto löschen“.
+  contact@barracudapps.com mit dem Betreff „Mein Konto löschen“.
 
 Die Löschung entfernt Ihr Profil, Ihren Fortschritt, Entwürfe und Ihre
 Anmeldedaten. Wir bewahren – soweit möglich anonymisiert – die Buchhaltungs-
@@ -256,7 +279,7 @@ Anliegen zu klären.
 * **Sphinxe sind Erwachsene**, deren Identität unser Team anhand eines
   Ausweisdokuments prüft.
 * Wenn Sie glauben, dass uns eine minderjährige Person personenbezogene Daten
-  übermittelt hat, kontaktieren Sie uns unter privacy@barracudapps.com; wir
+  übermittelt hat, kontaktieren Sie uns unter contact@barracudapps.com; wir
   löschen sie.
 
 ## 9. Sicherheit
@@ -285,4 +308,4 @@ bezeichnet stets die aktuelle Fassung.
 ## 11. Kontakt
 
 Barracud'Apps SRL — Place de l'Université 16/404, 1348 Louvain-la-Neuve, Belgien
-privacy@barracudapps.com
+contact@barracudapps.com

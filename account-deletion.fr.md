@@ -11,7 +11,7 @@ Votre compte est supprimé immédiatement. Inutile de nous contacter.
 
 ## Sans l'application
 
-Écrivez à **privacy@barracudapps.com** depuis l'adresse e-mail de votre
+Écrivez à **contact@barracudapps.com** depuis l'adresse e-mail de votre
 compte, avec l'objet « Supprimer mon compte EAST ». Nous le supprimons dans
 les 30 jours et vous le confirmons par e-mail.
 
